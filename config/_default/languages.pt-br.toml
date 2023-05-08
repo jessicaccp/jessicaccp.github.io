@@ -1,24 +1,24 @@
 languageCode = "pt-br"
-languageName = "Português do Brasil"
-displayName = "PT-BR"
+languageName = "Português"
+displayName = "PT"
 isoCode = "pt-br"
 weight = 1
 rtl = false
 
-title = "Jessica Patricio"
-logo = "img/logo.png"
-# description = "My awesome website"
-# copyright = "Copy, _right?_ :thinking_face:"
+title = "jessica ccp"
+# logo = "img/blowfish_banner_transparent.png"
+description = "Projects, tutorials and stuff. By Jessica Patricio."
+copyright = "CC BY-NC-SA 4.0"
 
 dateFormat = "2 January 2006"
 
 [author]
 name = "Jessica Patricio"
-# image = "img/blowfish_logo.png"
-headline = "Desenvolvedora"
-# bio = "A little bit about you"
+image = "img/memoji_apresentation.png"
+headline = "Python + Docker + Linux"
+bio = "Entusiasta e graduanda em Ciência da Computação."
 links = [
-# { email = "mailto:jessicacacau@gmail.com" },
+ { email = "mailto:jessicacacau@gmail.com" },
 #     { link = "https://link-to-some-website.com/" },
 #     { amazon = "https://www.amazon.com/hz/wishlist/ls/wishlist-id" },
 #     { apple = "https://www.apple.com" },
@@ -37,7 +37,7 @@ links = [
     { instagram = "https://instagram.com/jessica.logs" },
 #     { keybase = "https://keybase.io/username" },
 #     { kickstarter = "https://www.kickstarter.com/profile/username" },
-    { lastfm = "https://lastfm.com/user/jessicaccp" },
+    { lastfm = "https://last.fm/user/jessicaccp" },
     { linkedin = "https://linkedin.com/in/jessicaccp" },
 #     { mastodon = "https://mastodon.instance/@username" },
 #     { medium = "https://medium.com/username" },
