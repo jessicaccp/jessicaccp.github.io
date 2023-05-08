@@ -4,7 +4,6 @@ slug:
 description:
 lang: pt-br
 date: {{ .Date }}
-lastmod: {{ .Lastmod }}
 categories:
 - category
 tags:

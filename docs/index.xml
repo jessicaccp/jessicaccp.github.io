@@ -6,6 +6,27 @@
     <description>Recent content on jessica ccp</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>pt-br</language>
-    <copyright>CC BY-NC-SA 4.0</copyright><atom:link href="https://jessicaccp.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <copyright>CC BY-NC-SA 4.0</copyright>
+    <lastBuildDate>Mon, 08 May 2023 20:36:05 -0300</lastBuildDate><atom:link href="https://jessicaccp.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Teste</title>
+      <link>https://jessicaccp.github.io/posts/teste/</link>
+      <pubDate>Mon, 08 May 2023 20:36:05 -0300</pubDate>
+      
+      <guid>https://jessicaccp.github.io/posts/teste/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Sobre</title>
+      <link>https://jessicaccp.github.io/about/</link>
+      <pubDate>Mon, 08 May 2023 20:07:06 -0300</pubDate>
+      
+      <guid>https://jessicaccp.github.io/about/</guid>
+      <description>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jessicaccp.github.io/about/featured.jpg" />
+    </item>
+    
   </channel>
 </rss>

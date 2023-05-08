@@ -464,7 +464,17 @@
 
   
   <div class="relative flex flex-col grow">
-    <main id="main-content" class="grow" style="display: flex; justify-content: center; align-items: center;">
+    <main id="main-content" class="grow">
+
+      <script>
+        if (window.location.pathname === '/') {
+          var mainContent = document.getElementById('main-content');
+          mainContent.style.display = 'flex';
+          mainContent.style.justifyContent = 'center';
+          mainContent.style.alignItems = 'center';
+        }
+      </script>
+
       
   
   
