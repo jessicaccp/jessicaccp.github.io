@@ -32,8 +32,8 @@ smartTOCHideUnfocusedChildren = true
   showMenu = false
   showCopyright = true
   showThemeAttribution = true
-  showAppearanceSwitcher = true
-  showScrollToTop  = true
+#  showAppearanceSwitcher = true
+#  showScrollToTop  = true
 
 [homepage]
   layout = "background" # valid options: page, profile, hero, card, background, custom

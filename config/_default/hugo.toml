@@ -4,7 +4,7 @@
 
 theme = "blowfish"
 baseURL = "https://jessicaccp.github.io/"
-defaultContentLanguage = "pt-br"
+defaultContentLanguage = "en"
 
 publishDir = "docs"
 

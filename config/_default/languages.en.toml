@@ -1,9 +1,10 @@
-languageCode = "pt-br"
-languageName = "Português"
-displayName = "PT"
-isoCode = "pt-br"
-weight = 1
-rtl = false
+[languages.en.params]
+   languageCode = "en"
+   languageName = "English"
+   displayName = "EN"
+   isoCode = "en"
+   weight = 1
+   rtl = false
 
 title = "jessica ccp"
 # logo = "img/blowfish_banner_transparent.png"
