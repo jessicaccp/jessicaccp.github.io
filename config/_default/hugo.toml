@@ -1,0 +1,67 @@
+theme = "blowfish"
+baseURL = "https://jessicaccp.github.io/"
+defaultContentLanguage = "en"
+languageCode = "en"
+
+pluralizeListTitles = true
+enbaleRobotsTXT = true
+paginate = 5
+summaryLength = 0
+
+enableEmoji = true
+enableGitInfo = true
+publishDir = "docs"
+removePathAccents = true
+timeZone = "America/Sao_Paulo"
+
+# cleanDestinationDir = false
+# refLinksNotFoundURL = "404.html"
+# timeout = "60s"
+# titleCaseStyle = 
+
+[imaging]
+   anchor = 'Center'
+   quality = 100
+
+   [[imaging.exif]]
+      disableDate = true
+      disableLatLong = true
+
+[output]
+   home = ["HTML", "RSS", "JSON"]
+
+[permalinks]
+   pages = "/:slug/"
+   posts = "/:slug/"
+
+[related]
+   includeNewer = true
+   threshold = 50
+   toLower = true
+
+   [[related.indices]]
+      name = "tags"
+      weight = 100
+
+   [[related.indices]]
+      name = "categories"
+      weight = 100
+
+   [[related.indices]]
+      name = "series"
+      weight = 100
+
+   [[related.indices]]
+      name = "date"
+      weight = 10
+
+   [[related.indices]]
+      applyFilter = false
+      name = "fragmentrefs"
+      type = "fragments"
+      weight = 10
+
+[sitemap]
+   changefreq = "daily"
+   filename = "sitemap.xml"
+   priority = 0.5
