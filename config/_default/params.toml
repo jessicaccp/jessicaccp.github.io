@@ -6,7 +6,7 @@ description = "jessicaccp's webpage"
 enableCodeCopy = true
 enableSearch = true
 defaultBackgroundImage = "img/background2.jpg"
-defaultFeaturedImage = "img/background.jpg"
+# defaultFeaturedImage = "img/background.jpg"
 disableImageOptimization = false
 disableImageZoom = true
 highlightCurrentMenuArea = true
@@ -20,7 +20,7 @@ smartTOCHideUnfocusedChildren = true
    showLikes = false
    showDateUpdated = true
    showAuthor = true
-   showHero = false
+   showHero = true
    heroStyle = "background" # valid options: basic, big, background, thumbAndBackground
    layoutBackgroundBlur = true # only used when heroStyle equals background or thumbAndBackground
    layoutBackgroundHeaderSpace = true # only used when heroStyle equals background
@@ -65,7 +65,7 @@ smartTOCHideUnfocusedChildren = true
    layoutBackgroundBlur = false # only used when layout equals background
 
 [list]
-   showHero = false
+   showHero = true
    heroStyle = "background" # valid options: basic, big, background, thumbAndBackground
    layoutBackgroundBlur = true # only used when heroStyle equals background or thumbAndBackground
    layoutBackgroundHeaderSpace = true # only used when heroStyle equals background
@@ -85,7 +85,7 @@ smartTOCHideUnfocusedChildren = true
 
 [taxonomy]
    showTermCount = true
-   showHero = false
+   showHero = true
    heroStyle = "background" # valid options: basic, big, background, thumbAndBackground
    showBreadcrumbs = false
    showViews = false
@@ -94,7 +94,7 @@ smartTOCHideUnfocusedChildren = true
    cardView = true
 
 [term]
-   showHero = false
+   showHero = true
    heroStyle = "background" # valid options: basic, big, background, thumbAndBackground
    showBreadcrumbs = false
    showViews = false

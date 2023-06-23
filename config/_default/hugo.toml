@@ -9,6 +9,7 @@ enbaleRobotsTXT = true
 paginate = 5
 summaryLength = 0
 
+cleanDestinationDir = true
 enableEmoji = true
 enableGitInfo = true
 publishDir = "docs"

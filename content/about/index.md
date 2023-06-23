@@ -1,7 +1,8 @@
 ---
 title: "Sobre"
 slug: about
-description: Sobre mim.
+description: "Sobre mim"
+summary: "About me"
 lang: pt-br
 date: 2023-05-08T20:07:06-03:00
 draft: false

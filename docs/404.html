@@ -11,7 +11,7 @@
   <title>404 Page not found &middot; jessica ccp</title>
   <meta name="title" content="404 Page not found &middot; jessica ccp" />
   
-  <meta name="description" content="jessicaccp&#39;s webpage" />
+  <meta name="description" content="Projects, tutorials and stuff, by Jessica Patricio" />
   
   
   <meta name="robots" content="noarchive" />
@@ -28,8 +28,8 @@
   
   
   
-  <link type="text/css" rel="stylesheet" href="/css/main.bundle.min.55800f303ced971710fcec8763e3a2eb63b3fb2606988f7139a956fe0aea85d71ed6a30e6173ab797d2f7ffa06850e79622ce5d198b483b0c942f51afefdd89f.css"
-    integrity="sha512-VYAPMDztlxcQ/OyHY&#43;Oi62Oz&#43;yYGmI9xOalW/grqhdce1qMOYXOreX0vf/oGhQ55Yizl0Zi0g7DJQvUa/v3Ynw==" />
+  <link type="text/css" rel="stylesheet" href="/css/main.bundle.min.872bb8c92baa0c59f671411c240a73f349e412004324d94d280bf7c255f9c97c357bf3c7144591abe58a2412c76803a649cbb55cccbe8f61c24ba35b335268dc.css"
+    integrity="sha512-hyu4ySuqDFn2cUEcJApz80nkEgBDJNlNKAv3wlX5yXw1e/PHFEWRq&#43;WKJBLHaAOmScu1XMy&#43;j2HCS6NbM1Jo3A==" />
   
   
   <script type="text/javascript" src="/js/appearance.min.516a16745bea5a9bd011138d254cc0fd3973cd55ce6e15f3dec763e7c7c2c7448f8fe7b54cca811cb821b0c7e12cd161caace1dd794ac3d34d40937cbcc9ee12.js"
@@ -64,13 +64,13 @@
   
   
   <meta property="og:title" content="404 Page not found" />
-<meta property="og:description" content="jessicaccp&#39;s webpage" />
+<meta property="og:description" content="Projects, tutorials and stuff, by Jessica Patricio" />
 <meta property="og:type" content="website" />
-<meta property="og:url" content="https://jessicaccp.github.io/404.html" />
+<meta property="og:url" content="https://jessicaccp.github.io/404.html" /><meta property="og:site_name" content="jessica ccp" />
 
   <meta name="twitter:card" content="summary"/>
 <meta name="twitter:title" content="404 Page not found"/>
-<meta name="twitter:description" content="jessicaccp&#39;s webpage"/>
+<meta name="twitter:description" content="Projects, tutorials and stuff, by Jessica Patricio"/>
 
   
   
@@ -136,7 +136,7 @@
   </div>
   
   
-  <div class="min-h-[148px]"></div>
+  <div class="min-h-[100px]"></div>
 <div class="fixed inset-x-0 pl-[24px] pr-[24px]" style="z-index:100">
   <div id="menu-blur" class="absolute opacity-0 inset-x-0 top-0 h-full single_hero_background nozoom backdrop-blur-2xl shadow-2xl"></div>
   <div class="relative max-w-[64rem] ml-auto mr-auto">
@@ -465,6 +465,14 @@
   
   <div class="relative flex flex-col grow">
     <main id="main-content" class="grow">
+      <script>
+        if (window.location.pathname === '/') {
+          var mainContent = document.getElementById('main-content');
+          mainContent.style.display = 'flex';
+          mainContent.style.justifyContent = 'center';
+          mainContent.style.alignItems = 'center';
+        }
+      </script>
       
   <h1 class="mb-3 text-4xl font-extrabold">Page Not Found 😕</h1>
   <p class="mt-8 mb-12 text-neutral-400 dark:text-neutral-500">
@@ -483,9 +491,7 @@
     
     
     <p class="text-sm text-neutral-500 dark:text-neutral-400">
-      &copy;
-      2023
-      Jessica Patricio
+      CC BY-NC-SA 4.0
     </p>
     
 
