@@ -1,5 +1,6 @@
 theme = "blowfish"
 baseURL = "https://jessicaccp.github.io/"
+title = "jessica ccp"
 defaultContentLanguage = "en"
 languageCode = "en"
 
@@ -14,6 +15,7 @@ publishDir = "docs"
 removePathAccents = true
 timeZone = "America/Sao_Paulo"
 
+# googleAnalytics = "G-XXXXXXXXX"
 # cleanDestinationDir = false
 # refLinksNotFoundURL = "404.html"
 # timeout = "60s"
@@ -23,16 +25,12 @@ timeZone = "America/Sao_Paulo"
    anchor = 'Center'
    quality = 100
 
-   [[imaging.exif]]
+   [imaging.exif]
       disableDate = true
       disableLatLong = true
 
 [output]
    home = ["HTML", "RSS", "JSON"]
-
-[permalinks]
-   pages = "/:slug/"
-   posts = "/:slug/"
 
 [related]
    includeNewer = true

@@ -1,4 +1,3 @@
-{{- partial "partials/functions/warnings.html" .Site -}}
 <!DOCTYPE html>
 <html lang="{{ with .Site.Params.isoCode | default (.Site.LanguageCode | default " en") }} {{- . -}} {{ end }}" dir="{{ if .Site.Params.rtl | default false -}}
     rtl
@@ -24,6 +23,14 @@
   {{ end }}
   <div class="relative flex flex-col grow">
     <main id="main-content" class="grow">
+      <script>
+        if (window.location.pathname === '/') {
+          var mainContent = document.getElementById('main-content');
+          mainContent.style.display = 'flex';
+          mainContent.style.justifyContent = 'center';
+          mainContent.style.alignItems = 'center';
+        }
+      </script>
       {{ block "main" . }}{{ end }}
       {{ if and (.Site.Params.footer.showScrollToTop | default true) (gt .WordCount 1) }}
       {{- partial "scroll-to-top.html" . -}}

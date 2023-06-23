@@ -5,10 +5,11 @@ aliases: ""
 date: {{ .Date }}
 draft: true
 description: ""
+summary: ""
 categories:
-- example
+- 
 tags:
-- example
+- 
 keywords:
-- example
+- 
 ---
