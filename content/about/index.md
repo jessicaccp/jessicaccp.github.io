@@ -16,7 +16,7 @@ categories:
 
 Hey! I'm Jessica, how are you today? :)
 
-I'm a brazilian Computer Science undergraduate student who enjoys to learn about everything. I had the opportunity to work on Cloud Computing, Virtualization and Microservices projects, while being part of two research laboratories at university, LARCES/UECE and GESAD/UECE. Those experiences made me realize who I want to be as a professional and what to focus my knowledge on.
+I'm a brazilian Computer Science undergraduate student who enjoys to learn about everything. I had the opportunity to work on Cloud Computing, Virtualization and Microservices projects, while being part of two research laboratories at university, <abbr title="Computer Networks and Security Laboratory">LARCES</abbr>/<abbr title="State University of Ceará">UECE</abbr> and <abbr title="Distributed Software Engineering Group">GESAD</abbr>/<abbr title="State University of Ceará">UECE</abbr>. Those experiences made me realize who I want to be as a professional and what to focus my knowledge on.
 
 Other than technology, I love arts in general, mostly photography. Wish I had more time to work on that. I also love cats, puzzle and point-and-click games and sci-fi movies.
 
