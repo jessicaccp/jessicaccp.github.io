@@ -6,7 +6,17 @@
     <description>Recent content on jessica ccp</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 23 Jun 2023 15:22:14 -0300</lastBuildDate><atom:link href="https://jessicaccp.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 26 Jun 2023 22:27:56 -0300</lastBuildDate><atom:link href="https://jessicaccp.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Creating a GitHub page using Hugo</title>
+      <link>https://jessicaccp.github.io/posts/creating-a-github-page-using-hugo/</link>
+      <pubDate>Mon, 26 Jun 2023 22:27:56 -0300</pubDate>
+      
+      <guid>https://jessicaccp.github.io/posts/creating-a-github-page-using-hugo/</guid>
+      <description>The step by step of publishing a personal GitHub page and managing the content using Hugo</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jessicaccp.github.io/posts/creating-a-github-page-using-hugo/featured.jpg" />
+    </item>
+    
     <item>
       <title>About</title>
       <link>https://jessicaccp.github.io/about/</link>
