@@ -1,5 +1,4 @@
-category = "categories"
-post = "posts"
-series = "series"
 tag = "tags"
-topic = "topics"
+category = "categories"
+author = "authors"
+series = "series"

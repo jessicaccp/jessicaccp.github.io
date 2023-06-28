@@ -4,25 +4,43 @@
    weight = 10
 
 [[main]]
-   name = "Blog"
-   pageRef = "posts"
-   weight = 30
-
-[[main]]
    name = "About"
    pageRef = "/about"
    weight = 20
 
 [[main]]
+   name = "Blog"
+   pageRef = "posts"
+   weight = 30
+
+[[main]]
+   name = "Posts"
+   parent = "Blog"
+   pageRef = "posts"
+   weight = 10
+
+[[main]]
+   name = "Categories"
+   parent = "Blog"
+   pageRef = "categories"
+   weight = 20
+
+[[main]]
    name = "Tags"
+   parent = "Blog"
    pageRef = "tags"
-   weight = 40
+   weight = 30
+
+# [[main]]
+#    name = "Tags"
+#    pageRef = "tags"
+#    weight = 40
 
 [[main]]
    pre = "github"
    name = ""
    url = "https://github.com/jessicaccp/"
-   weight = 50
+   weight = 40
 
 # [[footer]]
 #    name = "Tags"
