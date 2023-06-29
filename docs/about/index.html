@@ -68,7 +68,7 @@
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://jessicaccp.github.io/about/" /><meta property="og:image" content="https://jessicaccp.github.io/about/featured.jpg"/><meta property="article:section" content="" />
 <meta property="article:published_time" content="2023-06-23T15:22:14-03:00" />
-<meta property="article:modified_time" content="2023-06-26T12:56:35-03:00" /><meta property="og:site_name" content="jessica ccp" />
+<meta property="article:modified_time" content="2023-06-29T11:30:55-03:00" /><meta property="og:site_name" content="jessica ccp" />
 
   <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:image" content="https://jessicaccp.github.io/about/featured.jpg"/>
@@ -95,12 +95,12 @@
     "dateCreated": "2023-06-23T15:22:14-03:00",
     "datePublished": "2023-06-23T15:22:14-03:00",
     
-    "dateModified": "2023-06-26T12:56:35-03:00",
+    "dateModified": "2023-06-29T11:30:55-03:00",
     
     
     
     "mainEntityOfPage": "true",
-    "wordCount": "188"
+    "wordCount": "216"
   }]
   </script>
 
@@ -696,7 +696,7 @@
 <div class="flex flex-row flex-wrap items-center">
   
   
-  <time datetime="2023-06-23 15:22:14 -0300 -03">Friday, 23 June 2023</time><span class="px-2 text-primary-500">&middot;</span><time datetime="2023-06-26 12:56:35 -0300 -03">Updated: Monday, 26 June 2023</time><span class="px-2 text-primary-500">&middot;</span><span>188 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">1 min</span>
+  <time datetime="2023-06-23 15:22:14 -0300 -03">Friday, 23 June 2023</time><span class="px-2 text-primary-500">&middot;</span><time datetime="2023-06-29 11:30:55 -0300 -03">Updated: Thursday, 29 June 2023</time><span class="px-2 text-primary-500">&middot;</span><span>216 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">2 mins</span>
   
 
   
@@ -755,15 +755,113 @@
     </div>
   </header>
   <section class="flex flex-col max-w-full mt-0 prose dark:prose-invert lg:flex-row">
-    
+     <div
+      class="order-first sm:max-w-prose lg:ml-auto px-0 lg:order-last lg:max-w-xs ltr:lg:pl-8 rtl:lg:pr-8">
+      <div class="toc ltr:pl-5 rtl:pr-5 print:hidden lg:sticky  lg:top-10 ">
+
+         <details open class="mt-0 overflow-hidden rounded-lg ltr:-ml-5 ltr:pl-5 rtl:-mr-5 rtl:pr-5 hidden lg:block">
+  <summary
+    class="block py-1 text-lg font-semibold cursor-pointer bg-neutral-100 text-neutral-800 ltr:-ml-5 ltr:pl-5 rtl:-mr-5 rtl:pr-5 dark:bg-neutral-700 dark:text-neutral-100 lg:hidden">
+    Table of contents
+  </summary>
+  <div
+    class="min-w-[220px] py-2 border-dotted border-neutral-300 ltr:-ml-5 ltr:border-l ltr:pl-5 rtl:-mr-5 rtl:border-r rtl:pr-5 dark:border-neutral-600">
+    <nav id="TableOfContents">
+  <ul>
+    <li><a href="#about-me">About me</a></li>
+    <li><a href="#about-the-blog">About the blog</a></li>
+  </ul>
+</nav>
+  </div>
+</details>
+<details class="mt-0 overflow-hidden rounded-lg ltr:-ml-5 ltr:pl-5 rtl:-mr-5 rtl:pr-5 lg:hidden">
+  <summary
+    class="py-1 text-lg font-semibold cursor-pointer bg-neutral-100 text-neutral-800 ltr:-ml-5 ltr:pl-5 rtl:-mr-5 rtl:pr-5 dark:bg-neutral-700 dark:text-neutral-100 lg:hidden">
+    Table of contents
+  </summary>
+  <div
+    class="py-2 border-dotted border-neutral-300 ltr:-ml-5 ltr:border-l ltr:pl-5 rtl:-mr-5 rtl:border-r rtl:pr-5 dark:border-neutral-600">
+    <nav id="TableOfContents">
+  <ul>
+    <li><a href="#about-me">About me</a></li>
+    <li><a href="#about-the-blog">About the blog</a></li>
+  </ul>
+</nav>
+  </div>
+</details>
+
+ 
+<script>
+  (function () {
+    var $toc = $('#TableOfContents');
+    if ($toc.length > 0) {
+      var $window = $(window);
+
+      function onScroll() {
+        var currentScroll = $window.scrollTop();
+        var h = $('.anchor');
+        var id = "";
+        h.each(function (i, e) {
+          e = $(e);
+          if (e.offset().top - $(window).height()/3 <= currentScroll) {
+            id = e.attr('id');
+          }
+        });
+        var active = $toc.find('a.active');      
+        if (active.length == 1 && active.eq(0).attr('href') == '#' + id) return true;
+
+        active.each(function (i, e) {
+           
+            $(e).removeClass('active').siblings('ul').hide();
+          
+        });
+        $toc.find('a[href="#' + id + '"]').addClass('active')
+        $toc.find('a[href="#' + id + '"]').parentsUntil('#TableOfContents').each(function (i, e) {
+          $(e).children('a').parents('ul').show();          
+        });
+      }
+
+      $window.on('scroll', onScroll);
+      $(document).ready(function () {
+         
+          $toc.find('a').parent('li').find('ul').hide();
+        
+        onScroll();
+      });
+    }
+  })();
+</script>
+   </div>
+      </div>
+      
       <div class="min-w-0 min-h-0 max-w-prose">
         
 
-        <p>Hey! I&rsquo;m Jessica, how are you today? :)</p>
-<p>I&rsquo;m a brazilian Computer Science undergraduate student who enjoys to learn about everything. I had the opportunity to work on Cloud Computing, Virtualization and Microservices projects, while being part of two research laboratories at university, <abbr title="Computer Networks and Security Laboratory">LARCES</abbr>/<abbr title="State University of Ceará">UECE</abbr> and <abbr title="Distributed Software Engineering Group">GESAD</abbr>/<abbr title="State University of Ceará">UECE</abbr>. Those experiences made me realize who I want to be as a professional and what to focus my knowledge on.</p>
+        <div id="about-me" class="anchor"></div>
+<h2 class="relative group">About me 
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+        <a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+            style="text-decoration-line: none !important;" href="#about-me" aria-label="Anchor">#</a></span>        
+    
+</h2>
+<p>Hey!</p>
+<p>I&rsquo;m Jessica, how are you today? :)</p>
+<p>I&rsquo;m a brazilian Computer Science undergraduate student who enjoys to learn about everything. I had the opportunity to work on Cloud Computing, Virtualization and Microservices projects, while being part of two research laboratories at university, <abbr title="Laboratory of Computer Networks and Security">LARCES</abbr>/<abbr title="State University of Ceará">UECE</abbr> and <abbr title="Group of Distributed Software Engineering">GESAD</abbr>/<abbr title="State University of Ceará">UECE</abbr>. Those experiences made me realize who I want to be as a professional (spoiler: not a researcher, but a developer) and what to focus my knowledge on.</p>
 <p>Other than technology, I love arts in general, mostly photography. Wish I had more time to work on that. I also love cats, puzzle and point-and-click games and sci-fi movies.</p>
-<p>Computer Science is one of my favorite things on earth since ever, even when I didn&rsquo;t know what CS was. I often experience how some specific information about some technologies are hard to find online, so I decided to put together some tutorials and personal reports about computer science stuff that I&rsquo;m working on or studying at the moment. I hope it helps someone.</p>
+<p>You can learn a little more about me on my <a href="https://www.linkedin.com/in/jessicaccp/"   target="_blank">
+    LinkedIn</a> and <a href="https://www.github.com/jessicaccp/"   target="_blank">
+    GitHub</a> profiles.</p>
 <p>If you want to contact me, my contact infos are below and on the Home page.</p>
+<div id="about-the-blog" class="anchor"></div>
+<h2 class="relative group">About the blog 
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+        <a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700"
+            style="text-decoration-line: none !important;" href="#about-the-blog" aria-label="Anchor">#</a></span>        
+    
+</h2>
+<p>Computer Science is one of my favorite things on earth since ever, even when I didn&rsquo;t know what CS was. I often experience how some specific information about some technologies are hard to find online, so I decided to put together some tutorials and personal reports about computer science stuff that I&rsquo;m working on or studying at the moment. I hope it helps someone.</p>
 <p>Have a nice day and drink water!</p>
 <blockquote>
 <p>Featured image by <a href="https://unsplash.com/photos/PXU__WOzmZU"   target="_blank">
