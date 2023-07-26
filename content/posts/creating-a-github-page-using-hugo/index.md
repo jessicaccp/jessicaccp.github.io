@@ -93,4 +93,4 @@ Create a portfolio, a blog, whatever you want. Have fun.
 
 You can check [Hugo documentation](https://gohugo.io/getting-started/) for more ways of setting and customizing your page.
 
-> Featured image by [Jr Korpa](https://unsplash.com/photos/Ye8OxxUp-x0)
+> Featured image by [Pawel Czerwinski](https://unsplash.com/photos/3NXZA_V3qOQ)

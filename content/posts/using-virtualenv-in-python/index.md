@@ -115,4 +115,4 @@ Hope it helps.
 - [Python Packaging User Guide](https://packaging.python.org/en/latest/tutorials/installing-packages/)
 - [pip documentation](https://pip.pypa.io/en/latest/user_guide/#user-installs)
 
-> Featured image by [Mark Basarab](https://unsplash.com/photos/1OtUkD_8svc)
+> Featured image by [Félix Besombes](https://unsplash.com/photos/EzrHLVd83h0)
