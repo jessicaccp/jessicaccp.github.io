@@ -5,9 +5,11 @@
     
   
     
+  
+    
       <url>
             <loc>https://jessicaccp.github.io/</loc>
-            <lastmod>2023-07-03T14:18:30-03:00</lastmod>
+            <lastmod>2023-07-26T11:31:38-03:00</lastmod>
             <changefreq>daily</changefreq>
             <priority>0.5</priority>
           </url>
@@ -16,7 +18,18 @@
     
       <url>
             <loc>https://jessicaccp.github.io/posts/</loc>
-            <lastmod>2023-07-03T14:18:30-03:00</lastmod>
+            <lastmod>2023-07-26T11:31:38-03:00</lastmod>
+            <changefreq>daily</changefreq>
+            <priority>0.5</priority>
+          </url>
+    
+  
+    
+  
+    
+      <url>
+            <loc>https://jessicaccp.github.io/posts/standards-for-git-commit-messages/</loc>
+            <lastmod>2023-07-26T11:31:38-03:00</lastmod>
             <changefreq>daily</changefreq>
             <priority>0.5</priority>
           </url>
@@ -33,7 +46,7 @@
     
       <url>
             <loc>https://jessicaccp.github.io/posts/using-virtualenv-in-python/</loc>
-            <lastmod>2023-07-03T14:18:30-03:00</lastmod>
+            <lastmod>2023-07-03T15:55:21-03:00</lastmod>
             <changefreq>daily</changefreq>
             <priority>0.5</priority>
           </url>
@@ -48,10 +61,6 @@
             <changefreq>daily</changefreq>
             <priority>0.5</priority>
           </url>
-    
-  
-    
-  
     
   
     
