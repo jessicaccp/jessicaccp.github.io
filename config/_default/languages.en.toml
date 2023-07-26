@@ -15,8 +15,8 @@
 [author]
    name = "Jessica Patricio"
    image = "img/memoji_apresentation.png"
-   headline = "Programming + Web Development + Linux"
-   bio = "Computer Science undergraduate student and enthusiast."
+   headline = "Programming + Linux + Web"
+   bio = "Computer Science student and enthusiast."
    links = [
    { email = "mailto:46j0yxyj5@mozmail.com" },
    # { link = "https://link-to-some-website.com/" },
