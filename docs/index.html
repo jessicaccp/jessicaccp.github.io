@@ -150,6 +150,29 @@
   <meta name="theme-color"/>
   
   
+  
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+  <script>
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyAPpDV_io3e5G5G66BFzrijUWXkUsk0sfw",
+      authDomain: "AIzaSyAPpDV_io3e5G5G66BFzrijUWXkUsk0sfw",
+      projectId: "jessicaccp-github-io",
+      storageBucket: "jessicaccp-github-io.appspot.com",
+      messagingSenderId: "307234144786",
+      appId: "1:307234144786:web:52e89a5a021ea501ac4ecb",
+      measurementId: "G-5HW91DBCF7"
+    };
+
+    var app = firebase.initializeApp(firebaseConfig);
+    var db = firebase.firestore();
+    var auth = firebase.auth();
+
+  </script>
+  
+  
 </head>
 <body
   class="flex flex-col h-screen px-6 m-auto text-lg leading-7 max-w-7xl bg-neutral text-neutral-900 dark:bg-neutral-800 dark:text-neutral sm:px-14 md:px-24 lg:px-32">
