@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>GitHub Pages on jessica ccp</title>
+    <title>GitHub Pages on Jessica Patricio</title>
     <link>https://jessicaccp.github.io/tags/github-pages/</link>
-    <description>Recent content in GitHub Pages on jessica ccp</description>
+    <description>Recent content in GitHub Pages on Jessica Patricio</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
+    <copyright>CC BY-NC-SA 4.0</copyright>
     <lastBuildDate>Mon, 26 Jun 2023 22:27:56 -0300</lastBuildDate><atom:link href="https://jessicaccp.github.io/tags/github-pages/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Creating a GitHub page using Hugo</title>
@@ -14,6 +15,7 @@
       
       <guid>https://jessicaccp.github.io/posts/creating-a-github-page-using-hugo/</guid>
       <description>The step by step of publishing a personal GitHub page and managing the content using Hugo</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jessicaccp.github.io/posts/creating-a-github-page-using-hugo/featured.jpg" />
     </item>
     
   </channel>

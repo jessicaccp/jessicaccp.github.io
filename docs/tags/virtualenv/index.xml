@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Virtualenv on jessica ccp</title>
+    <title>Virtualenv on Jessica Patricio</title>
     <link>https://jessicaccp.github.io/tags/virtualenv/</link>
-    <description>Recent content in Virtualenv on jessica ccp</description>
+    <description>Recent content in Virtualenv on Jessica Patricio</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
+    <copyright>CC BY-NC-SA 4.0</copyright>
     <lastBuildDate>Mon, 03 Jul 2023 14:18:30 -0300</lastBuildDate><atom:link href="https://jessicaccp.github.io/tags/virtualenv/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Using virtualenv in Python</title>
@@ -14,6 +15,7 @@
       
       <guid>https://jessicaccp.github.io/posts/using-virtualenv-in-python/</guid>
       <description>Creating and managing a virtual environment in Python</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jessicaccp.github.io/posts/using-virtualenv-in-python/featured.jpg" />
     </item>
     
   </channel>

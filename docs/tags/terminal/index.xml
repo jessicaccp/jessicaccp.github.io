@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Terminal on jessica ccp</title>
+    <title>Terminal on Jessica Patricio</title>
     <link>https://jessicaccp.github.io/tags/terminal/</link>
-    <description>Recent content in Terminal on jessica ccp</description>
+    <description>Recent content in Terminal on Jessica Patricio</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
+    <copyright>CC BY-NC-SA 4.0</copyright>
     <lastBuildDate>Wed, 28 Jun 2023 14:34:30 -0300</lastBuildDate><atom:link href="https://jessicaccp.github.io/tags/terminal/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Basic Git commands</title>
@@ -14,6 +15,7 @@
       
       <guid>https://jessicaccp.github.io/posts/basic-git-commands/</guid>
       <description>Some Git commands that every developer should know about</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jessicaccp.github.io/posts/basic-git-commands/featured.jpg" />
     </item>
     
   </channel>

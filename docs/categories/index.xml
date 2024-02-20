@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Categories on jessica ccp</title>
+    <title>Categories on Jessica Patricio</title>
     <link>https://jessicaccp.github.io/categories/</link>
-    <description>Recent content in Categories on jessica ccp</description>
+    <description>Recent content in Categories on Jessica Patricio</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
+    <copyright>CC BY-NC-SA 4.0</copyright>
     <lastBuildDate>Wed, 26 Jul 2023 11:31:38 -0300</lastBuildDate><atom:link href="https://jessicaccp.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Programming</title>
@@ -14,6 +15,7 @@
       
       <guid>https://jessicaccp.github.io/categories/programming/</guid>
       <description></description>
+      
     </item>
     
     <item>
@@ -23,15 +25,7 @@
       
       <guid>https://jessicaccp.github.io/categories/tutorial/</guid>
       <description></description>
-    </item>
-    
-    <item>
-      <title>Personal</title>
-      <link>https://jessicaccp.github.io/categories/personal/</link>
-      <pubDate>Fri, 23 Jun 2023 15:22:14 -0300</pubDate>
       
-      <guid>https://jessicaccp.github.io/categories/personal/</guid>
-      <description></description>
     </item>
     
   </channel>

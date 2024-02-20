@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>jessica ccp</title>
+    <title>Jessica Patricio</title>
     <link>https://jessicaccp.github.io/</link>
-    <description>Recent content on jessica ccp</description>
+    <description>Recent content on Jessica Patricio</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
+    <copyright>CC BY-NC-SA 4.0</copyright>
     <lastBuildDate>Wed, 26 Jul 2023 11:31:38 -0300</lastBuildDate><atom:link href="https://jessicaccp.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Standards for Git commit messages</title>
@@ -45,16 +46,6 @@
       <guid>https://jessicaccp.github.io/posts/creating-a-github-page-using-hugo/</guid>
       <description>The step by step of publishing a personal GitHub page and managing the content using Hugo</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jessicaccp.github.io/posts/creating-a-github-page-using-hugo/featured.jpg" />
-    </item>
-    
-    <item>
-      <title>About</title>
-      <link>https://jessicaccp.github.io/about/</link>
-      <pubDate>Fri, 23 Jun 2023 15:22:14 -0300</pubDate>
-      
-      <guid>https://jessicaccp.github.io/about/</guid>
-      <description>A little about the author.</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jessicaccp.github.io/about/featured.jpg" />
     </item>
     
   </channel>
