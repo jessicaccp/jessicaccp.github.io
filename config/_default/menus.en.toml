@@ -1,35 +1,35 @@
 [[main]]
-   name = "Home"
-   pageRef = "/"
-   weight = 10
+name = "Home"
+pageRef = "/"
+weight = 10
 
 [[main]]
-   name = "About"
-   pageRef = "/about"
-   weight = 20
+name = "About"
+pageRef = "about"
+weight = 30
 
 [[main]]
-   name = "Blog"
-   pageRef = "posts"
-   weight = 30
+name = "Blog"
+pageRef = "posts"
+weight = 20
 
-[[main]]
-   name = "Posts"
-   parent = "Blog"
-   pageRef = "posts"
-   weight = 10
+# [[main]]
+# name = "Posts"
+# parent = "Blog"
+# pageRef = "posts"
+# weight = 10
 
-[[main]]
-   name = "Categories"
-   parent = "Blog"
-   pageRef = "categories"
-   weight = 20
+# [[main]]
+# name = "Categories"
+# parent = "Blog"
+# pageRef = "categories"
+# weight = 20
 
-[[main]]
-   name = "Tags"
-   parent = "Blog"
-   pageRef = "tags"
-   weight = 30
+# [[main]]
+# name = "Tags"
+# parent = "Blog"
+# pageRef = "tags"
+# weight = 30
 
 # [[main]]
 #    name = "Tags"
@@ -37,17 +37,17 @@
 #    weight = 40
 
 [[main]]
-   pre = "github"
-   name = ""
-   url = "https://github.com/jessicaccp/"
-   weight = 40
+pre = "github"
+name = ""
+url = "https://github.com/jessicaccp/"
+weight = 40
 
-# [[footer]]
-#    name = "Tags"
-#    pageRef = "tags"
-#    weight = 10
+[[footer]]
+name = "Tags"
+pageRef = "tags"
+weight = 10
 
-# [[footer]]
-#    name = "Categories"
-#    pageRef = "categories"
-#    weight = 20
+[[footer]]
+name = "Categories"
+pageRef = "categories"
+weight = 20

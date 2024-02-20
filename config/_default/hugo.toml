@@ -1,6 +1,6 @@
 theme = "blowfish"
 baseURL = "https://jessicaccp.github.io/"
-title = "jessica ccp"
+title = "Jessica Patricio"
 defaultContentLanguage = "en"
 languageCode = "en"
 
@@ -8,6 +8,9 @@ pluralizeListTitles = true
 enbaleRobotsTXT = true
 paginate = 5
 summaryLength = 0
+
+buildDrafts = false
+buildFuture = false
 
 cleanDestinationDir = true
 enableEmoji = true
@@ -23,44 +26,48 @@ timeZone = "America/Sao_Paulo"
 # titleCaseStyle = 
 
 [imaging]
-   anchor = 'Center'
-   quality = 100
+anchor = 'Center'
+quality = 100
 
-   [imaging.exif]
-      disableDate = true
-      disableLatLong = true
+[imaging.exif]
+disableDate = true
+disableLatLong = true
 
-[output]
-   home = ["HTML", "RSS", "JSON"]
+[outputs]
+home = ["HTML", "RSS", "JSON"]
 
 [related]
-   includeNewer = true
-   threshold = 50
-   toLower = true
+includeNewer = true
+threshold = 50
+toLower = true
 
-   [[related.indices]]
-      name = "tags"
-      weight = 100
+[[related.indices]]
+name = "tags"
+weight = 100
 
-   [[related.indices]]
-      name = "categories"
-      weight = 100
+[[related.indices]]
+name = "categories"
+weight = 100
 
-   [[related.indices]]
-      name = "series"
-      weight = 100
+[[related.indices]]
+name = "series"
+weight = 100
 
-   [[related.indices]]
-      name = "date"
-      weight = 10
+[[related.indices]]
+name = "authors"
+weight = 0
 
-   [[related.indices]]
-      applyFilter = false
-      name = "fragmentrefs"
-      type = "fragments"
-      weight = 10
+[[related.indices]]
+name = "date"
+weight = 10
+
+[[related.indices]]
+applyFilter = false
+name = 'fragmentrefs'
+type = 'fragments'
+weight = 10
 
 [sitemap]
-   changefreq = "daily"
-   filename = "sitemap.xml"
-   priority = 0.5
+changefreq = "daily"
+filename = "sitemap.xml"
+priority = 0.5

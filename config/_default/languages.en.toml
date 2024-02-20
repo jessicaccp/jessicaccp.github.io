@@ -1,34 +1,36 @@
+languageCode = "en"
+languageName = "English"
+weight = 1
+title = "Jessica Patricio"
+
 [params]
-   languageCode = "en"
-   languageName = "English"
-   weight = 1
-   title = "jessica ccp"
-   displayName = "EN"
-   isoCode = "en"
-   rtl = false
-   dateFormat = "Monday, _2 January 2006"
-   # logo = "img/logo.png"
-   # secondaryLogo = "" # inverted colors
-   description = "Projects, tutorials and stuff, by Jessica Patricio"
-   copyright = "CC BY-NC-SA 4.0"
+displayName = "EN"
+isoCode = "en"
+rtl = false
+dateFormat = "2 January 2006"
+# logo = "img/logo.png"
+# secondaryLogo = "" # inverted colors
+description = "Projects, tutorials and stuff."
+copyright = "CC BY-NC-SA 4.0"
 
 [author]
-   name = "Jessica Patricio"
-   image = "img/memoji_apresentation.png"
-   headline = "Programming + Linux + Web"
-   bio = "Computer Science student and enthusiast."
-   links = [
-   { email = "mailto:46j0yxyj5@mozmail.com" },
+bio = "Full Stack Developer. BSc in Computer Science. Passionate about programming. Believes in a more accessible and inclusive internet."
+name = "Jessica Patricio"
+image = "img/memoji_apresentation.png"
+headline = "Full Stack Developer"
+links = [
+   { email = "mailto:jessicacacau@gmail.com" },
    # { link = "https://link-to-some-website.com/" },
    # { amazon = "https://www.amazon.com/hz/wishlist/ls/wishlist-id" },
    # { apple = "https://www.apple.com" },
    # { blogger = "https://username.blogspot.com/" },
+   # { bluesky = "https://bsky.app/profile/username" },
    # { codepen = "https://codepen.io/username" },
    # { dev = "https://dev.to/username" },
    # { discord = "https://discord.gg/invitecode" },
    # { dribbble = "https://dribbble.com/username" },
    # { facebook = "https://facebook.com/username" },
-   # { flickr = "https://www.flickr.com/photos/username/" },
+   { flickr = "https://www.flickr.com/photos/jessicaccp/" },
    # { foursquare = "https://foursquare.com/username" },
    { github = "https://github.com/jessicaccp" },
    # { gitlab = "https://gitlab.com/username" },
@@ -37,7 +39,7 @@
    { instagram = "https://instagram.com/jessica.logs" },
    # { keybase = "https://keybase.io/username" },
    # { kickstarter = "https://www.kickstarter.com/profile/username" },
-   { lastfm = "https://last.fm/user/jessicaccp" },
+   { lastfm = "https://last.fm/user/nottodayjessica" },
    { linkedin = "https://linkedin.com/in/jessicaccp" },
    # { mastodon = "https://mastodon.instance/@username" },
    # { medium = "https://medium.com/username" },
@@ -57,7 +59,8 @@
    # { tumblr = "https://username.tumblr.com" },
    # { twitch = "https://twitch.tv/username" },
    # { twitter = "https://twitter.com/username" },
+   # { x-twitter = "https://twitter.com/username" },
    # { whatsapp = "https://wa.me/phone-number" },
    # { youtube = "https://youtube.com/username" },
    # { ko-fi = "https://ko-fi.com/username" },
-   ]
+]
