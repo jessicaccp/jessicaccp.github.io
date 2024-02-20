@@ -3,7 +3,7 @@ title: "About"
 slug: "about"
 # aliases: ""
 date: 2023-06-23T15:22:14-03:00
-draft: false
+draft: true
 description: "A little about the author."
 summary: "A little about the author."
 categories:
