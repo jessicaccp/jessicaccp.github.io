@@ -1,0 +1,14 @@
+{
+    "name": "Jessica Patricio",
+    "image" : "img/memoji_apresentation.png",
+    "bio": "Full Stack Developer. BSc in Computer Science. Passionate about programming. Believes in a more accessible and inclusive internet.",
+    "social": [
+        { "email": "mailto:jessicacacau@gmail.com" },
+        { "github": "https://github.com/jessicaccp" },
+        { "linkedin": "https://linkedin.com/in/jessicaccp" },
+        { "instagram": "https://instagram.com/jessica.logs" },
+        { "lastfm": "https://last.fm/user/nottodayjessica" },
+        { "flickr": "https://www.flickr.com/photos/jessicaccp/" }
+        
+    ]
+}

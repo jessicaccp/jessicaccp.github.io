@@ -1,19 +1,22 @@
 ---
+draft: false
 title: "Basic Git commands"
 slug: "basic-git-commands"
 aliases: ""
 date: 2023-06-28T14:34:30-03:00
-draft: false
 description: "Some Git commands that every developer should know about"
 summary: "Some Git commands that every developer should know about"
 categories:
 - Programming
 tags:
 - Git
-- Terminal
-# keywords:
-# - 
+- Shell
+# series:
+# - series
+keywords: "git, command, development, programming, terminal, shell, developer"
 showTableOfContents: true
+authors:
+- "jessica-patricio"
 ---
 
 Hey! How are you today?

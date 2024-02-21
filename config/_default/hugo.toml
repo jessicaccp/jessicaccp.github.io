@@ -19,7 +19,7 @@ publishDir = "docs"
 removePathAccents = true
 timeZone = "America/Sao_Paulo"
 
-# googleAnalytics = "G-XXXXXXXXX"
+googleAnalytics = "G-5HW91DBCF7"
 # cleanDestinationDir = false
 # refLinksNotFoundURL = "404.html"
 # timeout = "60s"

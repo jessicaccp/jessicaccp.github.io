@@ -2,13 +2,13 @@ author = "Jessica Patricio"
 autoSwitchAppearance = true
 colorScheme = "noir"
 defaultAppearance = "dark"
-description = "Projects, tutorials and stuff."
-enableCodeCopy = true
-enableSearch = true
-defaultBackgroundImage = "img/background2.jpg"
+defaultBackgroundImage = "img/main_background.jpg"
 # defaultFeaturedImage = "img/background.jpg"
+description = "Projects, tutorials and stuff."
 disableImageOptimization = false
 disableImageZoom = true
+enableCodeCopy = true
+enableSearch = true
 highlightCurrentMenuArea = true
 # mainSections = ["section1", "section2"]
 robots = "noarchive"
@@ -16,33 +16,14 @@ smartTOC = true
 smartTOCHideUnfocusedChildren = true
 
 [article]
-showDate = true
-showViews = true
-showLikes = true
-showDateOnlyInArticle = false
-showDateUpdated = false
-showAuthor = true
-showHero = true
-heroStyle = "background"           # valid options: basic, big, background, thumbAndBackground
-layoutBackgroundBlur = true        # only used when heroStyle equals background or thumbAndBackground
-layoutBackgroundHeaderSpace = true # only used when heroStyle equals background
-showBreadcrumbs = true
-showDraftLabel = true
-showEdit = false
-# editURL = "https://github.com/username/repo/"
 editAppendPath = true
-seriesOpened = false
-showHeadingAnchors = true
-showPagination = true
+# editURL = "https://github.com/username/repo/"
+heroStyle = "background" # valid options: basic, big, background, thumbAndBackground
 invertPagination = false
-showReadingTime = true
-showTableOfContents = true
-showRelatedContent = true
+layoutBackgroundBlur = true # only used when heroStyle equals background or thumbAndBackground
+layoutBackgroundHeaderSpace = true # only used when heroStyle equals background
 relatedContentLimit = 3
-showTaxonomies = true
-showAuthorsBadges = true
-showWordCount = false
-showSummary = false
+seriesOpened = false
 sharingLinks = [
    "linkedin",
    "twitter",
@@ -53,90 +34,110 @@ sharingLinks = [
    "whatsapp",
    "telegram",
 ]
+showAuthor = false
+showAuthorsBadges = false
+showBreadcrumbs = true
+showDate = true
+showDateOnlyInArticle = false
+showDateUpdated = false
+showDraftLabel = true
+showEdit = false
+showHeadingAnchors = true
+showHero = true
+showLikes = true
+showPagination = true
+showReadingTime = true
+showRelatedContent = true
+showSummary = false
+showTableOfContents = true
+showTaxonomies = true
+showViews = true
+showWordCount = false
+showZenMode = true
 
 [footer]
-showMenu = true
-showCopyright = true
-showThemeAttribution = true
 showAppearanceSwitcher = true
+showCopyright = true
+showMenu = true
 showScrollToTop = true
+showThemeAttribution = true
 
 [header]
 layout = "fixed" # valid options: basic, fixed, fixed-fill, fixed-fill-blur
 
 [homepage]
-layout = "background" # valid options: page, profile, hero, card, background, custom
-#homepageImage = "IMAGE.jpg" # used in: hero, and card
-showRecent = true
-showRecentItems = 3
-showMoreLink = true
-showMoreLinkDest = "/posts"
 cardView = true
 cardViewScreenWidth = false
+# homepageImage = "IMAGE.jpg" # used in: hero, and card
+layout = "background"        # valid options: page, profile, hero, card, background, custom
 layoutBackgroundBlur = false # only used when layout equals background
+showMoreLink = true
+showMoreLinkDest = "/posts"
+showRecent = true
+showRecentItems = 3
 
 [list]
-showHero = true
+cardView = true
+cardViewScreenWidth = false
+constrainItemsWidth = false
+groupByYear = false
 heroStyle = "background"           # valid options: basic, big, background, thumbAndBackground
 layoutBackgroundBlur = true        # only used when heroStyle equals background or thumbAndBackground
 layoutBackgroundHeaderSpace = true # only used when heroStyle equals background
 showBreadcrumbs = true
-showSummary = true
-showViews = false
-showLikes = false
-showTableOfContents = true
 showCards = true
-groupByYear = false
-cardView = true
-cardViewScreenWidth = false
-constrainItemsWidth = false
+showHero = true
+showLikes = false
+showSummary = true
+showTableOfContents = true
+showViews = false
 
 [sitemap]
 excludedKinds = ["taxonomy", "term"]
 
 [taxonomy]
-showTermCount = false
-showHero = true
+cardView = true
 heroStyle = "background"   # valid options: basic, big, background, thumbAndBackground
 showBreadcrumbs = true
-showViews = false
+showHero = true
 showLikes = false
 showTableOfContents = true
-cardView = true
+showTermCount = false
+showViews = false
 
 [term]
-showHero = true
-heroStyle = "background"    # valid options: basic, big, background, thumbAndBackground
-showBreadcrumbs = true
-showViews = false
-showLikes = false
-showTableOfContents = true
-groupByYear = false
 cardView = true
 cardViewScreenWidth = false
+groupByYear = false
+heroStyle = "background"    # valid options: basic, big, background, thumbAndBackground
+showBreadcrumbs = true
+showHero = true
+showLikes = false
+showTableOfContents = true
+showViews = false
 
 [firebase]
 apiKey = "AIzaSyAPpDV_io3e5G5G66BFzrijUWXkUsk0sfw"
+appId = "1:307234144786:web:52e89a5a021ea501ac4ecb"
 authDomain = "jessicaccp-github-io.firebaseapp.com"
+measurementId = "G-5HW91DBCF7"
+messagingSenderId = "307234144786"
 projectId = "jessicaccp-github-io"
 storageBucket = "jessicaccp-github-io.appspot.com"
-messagingSenderId = "307234144786"
-appId = "1:307234144786:web:52e89a5a021ea501ac4ecb"
-measurementId = "G-5HW91DBCF7"
 
 # [fathomAnalytics]
-# site = "ABC12345"
 # domain = "llama.yoursite.com"
+# site = "ABC12345"
 
 # [buymeacoffee]
-# identifier = ""
 # globalWidget = true
-# globalWidgetMessage = "Hello"
 # globalWidgetColor = "#FFDD00"
+# globalWidgetMessage = "Hello"
 # globalWidgetPosition = "Right"
+# identifier = ""
 
 # [verification]
-# google = ""
 # bing = ""
+# google = ""
 # pinterest = ""
 # yandex = ""

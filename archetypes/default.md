@@ -1,7 +1,6 @@
 ---
 draft: true
 title: "{{ replace .Name "-" " " | title }}"
-# project_url: https://project.url
 # slug: ""
 # aliases:
 # - alias
@@ -16,4 +15,7 @@ summary: ""
 # - series
 # keywords:
 # - meta keyword
+showTableOfContents: true
+author:
+- "jessica-patricio"
 ---
