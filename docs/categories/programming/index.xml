@@ -19,6 +19,16 @@
     </item>
     
     <item>
+      <title>Using virtualenv in Python</title>
+      <link>https://jessicaccp.github.io/posts/using-virtualenv-in-python/</link>
+      <pubDate>Mon, 03 Jul 2023 14:18:30 -0300</pubDate>
+      
+      <guid>https://jessicaccp.github.io/posts/using-virtualenv-in-python/</guid>
+      <description>Creating and managing a virtual environment in Python</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jessicaccp.github.io/posts/using-virtualenv-in-python/featured.jpg" />
+    </item>
+    
+    <item>
       <title>Basic Git commands</title>
       <link>https://jessicaccp.github.io/posts/basic-git-commands/</link>
       <pubDate>Wed, 28 Jun 2023 14:34:30 -0300</pubDate>

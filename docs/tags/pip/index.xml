@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Programming on Jessica Patricio</title>
-    <link>https://jessicaccp.github.io/tags/programming/</link>
-    <description>Recent content in Programming on Jessica Patricio</description>
+    <title>Pip on Jessica Patricio</title>
+    <link>https://jessicaccp.github.io/tags/pip/</link>
+    <description>Recent content in Pip on Jessica Patricio</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>CC BY-NC-SA 4.0</copyright>
-    <lastBuildDate>Mon, 03 Jul 2023 14:18:30 -0300</lastBuildDate><atom:link href="https://jessicaccp.github.io/tags/programming/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 03 Jul 2023 14:18:30 -0300</lastBuildDate><atom:link href="https://jessicaccp.github.io/tags/pip/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Using virtualenv in Python</title>
       <link>https://jessicaccp.github.io/posts/using-virtualenv-in-python/</link>

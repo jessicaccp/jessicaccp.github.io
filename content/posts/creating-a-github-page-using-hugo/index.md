@@ -11,9 +11,7 @@ categories:
 tags:
 - GitHub Pages
 - Hugo
-# keywords:
-# - 
-# showTableOfContents: true
+# showTableOfContents: false
 authors:
 - "jessica-patricio"
 ---
@@ -28,7 +26,7 @@ Today I'm here to share the process of publishing your own personal GitHub page 
 
 2. Now that you already have one, you'll need to create a repository named `your-username.github.io`. Choose a license, create a readme file, like any other project.
 
-3. Open the terminal, go to the directory you want to clone your website project and do it.
+3. Open a shell prompt, go to the directory you want to clone your website project and do it.
 
 ```bash
 $ cd path/to/my-repositories
@@ -71,7 +69,7 @@ $ hugo new content/posts/test-post/index.md
 $ hugo server -D
 ```
 
-Open `localhost:1313` on your browser and *ta-da!* You have your running local server. The `-D` on the last command is for locally showing the pages marked as `draft: true`. These pages we not be available when you generate your HTML content.
+Open `localhost:1313` on your browser and *ta-da!* You have your running local server. The `-D` on the last command is for locally showing the pages marked as `draft: true`. These pages will not be available when you generate your HTML content.
 
 8. Before pushing the changes, you'll have to locate the `config.toml` or `hugo.toml` file. On this file you can set all the parameters of your website. For the GitHub page to work, at first, you'll have to at least set:
 

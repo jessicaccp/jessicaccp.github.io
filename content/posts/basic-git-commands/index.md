@@ -2,24 +2,24 @@
 draft: false
 title: "Basic Git commands"
 slug: "basic-git-commands"
-aliases: ""
+# aliases: ""
 date: 2023-06-28T14:34:30-03:00
 description: "Some Git commands that every developer should know about"
 summary: "Some Git commands that every developer should know about"
 categories:
 - Programming
+- Version control
 tags:
 - Git
 - Shell
 # series:
 # - series
-keywords: "git, command, development, programming, terminal, shell, developer"
-showTableOfContents: true
+# showTableOfContents: false
 authors:
 - "jessica-patricio"
 ---
 
-Hey! How are you today?
+Hey! How are you today? 
 
 I was studying some specificies of GitHub and it came to me that I should really understand the basics before going into something harder. So I'm writing this post to help me to remember the purpose of these Git commands.
 
@@ -57,7 +57,7 @@ $ git merge branch-name
 1. Creates a new branch.
 2. Deletes the branch.
 3. Switches to the branch.
-4. Merges the branch "branch-name" into the current branch. [Here](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) explains it better.
+4. Merges the branch "branch-name" into the current branch. This [article](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) explains it better.
 
 ## Making changes
 

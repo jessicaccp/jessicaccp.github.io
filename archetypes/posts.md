@@ -13,9 +13,7 @@ summary: ""
 # - tag
 # series:
 # - series
-# keywords:
-# - meta keyword
-showTableOfContents: true
-author:
+# showTableOfContents: false
+authors:
 - "jessica-patricio"
 ---

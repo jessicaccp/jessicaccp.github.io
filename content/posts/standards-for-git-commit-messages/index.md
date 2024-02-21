@@ -1,18 +1,17 @@
 ---
 title: "Standards for Git commit messages"
 slug: "standards-for-git-commit-messages"
-aliases: ""
+# aliases: ""
 date: 2023-07-26T11:31:38-03:00
 draft: false
 description: "Suggested practices for writing good Git commit messages"
 summary: "Suggested practices for writing good Git commit messages"
 categories:
 - Programming
+- Version control
 tags:
 - Git
-# keywords:
-# -
-showTableOfContents: true
+# showTableOfContents: false
 authors:
 - "jessica-patricio"
 ---

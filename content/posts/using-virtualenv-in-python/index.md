@@ -1,20 +1,20 @@
 ---
 title: "Using virtualenv in Python"
 slug: "using-virtualenv-in-python"
-aliases: ""
+# aliases: ""
 date: 2023-07-03T14:18:30-03:00
 draft: false
 description: "Creating and managing a virtual environment in Python"
 summary: "Creating and managing a virtual environment in Python"
 categories:
 - Tutorial
+- Programming
 tags:
 - Python
+- Pip
 - Virtualenv
-- Programming
-# keywords:
-
-showTableOfContents: true
+- Shell
+# showTableOfContents: false
 authors:
 - "jessica-patricio"
 ---
@@ -64,12 +64,12 @@ Your venv is set and there should be a folder inside your project named `venv`. 
 $ source venv/bin/activate
 ```
 
-It'll show something like `(venv)` next to your user on the terminal.
+It'll show something like `(venv)` next to your user on the shell prompt.
 
 If you're using git, don't forget to add the folder to gitignore.
 
 ```bash
-$ echo 'venv' > .gitignore
+$ echo 'venv' >> .gitignore
 ```
 
 As you finish installing packages to your project, you must generate their info to the requirements file.
