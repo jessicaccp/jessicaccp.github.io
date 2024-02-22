@@ -109,5 +109,3 @@ Stay safe!
 
 - [Git Cheat Sheets](https://training.github.com/)
 - [Git Reference](https://git-scm.com/docs)
-
-> Featured image by [Jr Korpa](https://unsplash.com/photos/tBA_u2bUMfg)

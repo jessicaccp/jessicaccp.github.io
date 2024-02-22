@@ -92,5 +92,3 @@ Wait a little. Soon your GitHub page we'll be live, under `https://your-username
 Create a portfolio, a blog, whatever you want. Have fun.
 
 You can check [Hugo documentation](https://gohugo.io/getting-started/) for more ways of setting and customizing your page.
-
-> Featured image by [Pawel Czerwinski](https://unsplash.com/photos/3NXZA_V3qOQ)

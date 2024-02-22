@@ -1,11 +1,15 @@
 ---
 title: "Resume"
-# date: 1900-01-01
-# lastmod: 2024-02-21
+slug: "../resume"
+description: "Author's resume"
+summary: "Author's resume"
+date: 2024-02-20
+lastmod: 2024-02-21
 draft: false
 showDate: false
-showDateUpdated: false
+showDateUpdated: true
 sharingLinks: false
+showBreadcrumbs: false
 showReadingTime: false
 showTableOfContents: true
 showLikes: false
