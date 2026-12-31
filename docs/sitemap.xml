@@ -3,62 +3,62 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>https://jessicaccp.github.io/credits/</loc>
-    <lastmod>2024-02-21T00:00:00-03:00</lastmod>
+    <loc>https://jessicaccp.github.io/pages/../credits/</loc>
+    <lastmod>2024-02-22T00:09:23-03:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://jessicaccp.github.io/</loc>
-    <lastmod>2024-02-21T16:44:01-03:00</lastmod>
+    <lastmod>2024-02-22T00:09:23-03:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://jessicaccp.github.io/pages/</loc>
-    <lastmod>2024-02-21T00:00:00-03:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://jessicaccp.github.io/resume/</loc>
-    <lastmod>2024-02-21T00:00:00-03:00</lastmod>
+    <loc>https://jessicaccp.github.io/pages/../resume/</loc>
+    <lastmod>2024-02-22T00:09:23-03:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://jessicaccp.github.io/posts/standards-for-git-commit-messages/</loc>
-    <lastmod>2024-02-21T16:44:01-03:00</lastmod>
+    <lastmod>2024-02-22T00:09:23-03:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://jessicaccp.github.io/posts/using-virtualenv-in-python/</loc>
-    <lastmod>2024-02-21T16:44:01-03:00</lastmod>
+    <lastmod>2024-02-22T00:09:23-03:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://jessicaccp.github.io/posts/basic-git-commands/</loc>
-    <lastmod>2024-02-21T16:44:01-03:00</lastmod>
+    <lastmod>2024-02-22T00:09:23-03:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://jessicaccp.github.io/posts/creating-a-github-page-using-hugo/</loc>
-    <lastmod>2024-02-21T16:44:01-03:00</lastmod>
+    <lastmod>2024-02-22T00:09:23-03:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://jessicaccp.github.io/about/</loc>
-    <lastmod>2024-02-21T00:00:00-03:00</lastmod>
+    <loc>https://jessicaccp.github.io/pages/../about/</loc>
+    <lastmod>2024-02-22T00:09:23-03:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jessicaccp.github.io/pages/</loc>
+    <lastmod>2024-02-22T00:09:23-03:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://jessicaccp.github.io/posts/</loc>
-    <lastmod>2024-02-21T16:44:01-03:00</lastmod>
+    <lastmod>2024-02-22T00:09:23-03:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>

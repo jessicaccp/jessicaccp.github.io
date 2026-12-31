@@ -1,5 +1,5 @@
-languageCode = "en"
-languageName = "English"
+locale = "en"
+label = "English"
 weight = 1
 title = "Jessica Patricio"
 
@@ -13,7 +13,7 @@ dateFormat = "2 Jan 2006"
 description = "Projects, tutorials and stuff."
 copyright = "CC BY-NC-SA 4.0"
 
-[author]
+[params.author]
 bio = "Full Stack Developer. BSc in Computer Science. Passionate about programming. Believes in a more accessible and inclusive internet."
 name = "Jessica Patricio"
 image = "img/memoji_apresentation.png"
