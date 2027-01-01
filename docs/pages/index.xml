@@ -11,32 +11,32 @@
     
     <item>
       <title>Credits</title>
-      <link>https://jessicaccp.github.io/pages/../credits/</link>
+      <link>https://jessicaccp.github.io/credits/</link>
       <pubDate>Tue, 20 Feb 2024 00:00:00 -0300</pubDate>
       
-      <guid>https://jessicaccp.github.io/pages/../credits/</guid>
+      <guid>https://jessicaccp.github.io/credits/</guid>
       <description>Website&amp;rsquo;s credits</description>
       
     </item>
     
     <item>
       <title>Resume</title>
-      <link>https://jessicaccp.github.io/pages/../resume/</link>
+      <link>https://jessicaccp.github.io/resume/</link>
       <pubDate>Tue, 20 Feb 2024 00:00:00 -0300</pubDate>
       
-      <guid>https://jessicaccp.github.io/pages/../resume/</guid>
-      <description>Author&amp;rsquo;s resume</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jessicaccp.github.io/pages/../resume/featured.jpg" />
+      <guid>https://jessicaccp.github.io/resume/</guid>
+      <description>Jessica Patricio&amp;rsquo;s experience, education, research and publications</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jessicaccp.github.io/resume/featured.jpg" />
     </item>
     
     <item>
       <title>About</title>
-      <link>https://jessicaccp.github.io/pages/../about/</link>
+      <link>https://jessicaccp.github.io/about/</link>
       <pubDate>Fri, 23 Jun 2023 15:22:14 -0300</pubDate>
       
-      <guid>https://jessicaccp.github.io/pages/../about/</guid>
-      <description>About the author</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jessicaccp.github.io/pages/../about/featured.jpg" />
+      <guid>https://jessicaccp.github.io/about/</guid>
+      <description>About Jessica Patricio, Full-Stack Developer and researcher</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jessicaccp.github.io/about/featured.jpg" />
     </item>
     
   </channel>
