@@ -10,7 +10,7 @@ enableCodeCopy = true
 enableSearch = true
 highlightCurrentMenuArea = true
 # mainSections = ["section1", "section2"]
-robots = "noarchive"
+robots = "none"
 smartTOC = true
 smartTOCHideUnfocusedChildren = true
 
