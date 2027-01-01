@@ -13,8 +13,9 @@ categories:
 tags:
 - Git
 - Shell
-# series:
-# - series
+series:
+- "Git commands"
+series_order: 1
 # showTableOfContents: false
 authors:
 - "jessica-patricio"
