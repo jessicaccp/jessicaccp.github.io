@@ -12,7 +12,7 @@ enableSearch = true
 enableStructuredBreadcrumbs = true
 highlightCurrentMenuArea = true
 # mainSections = ["section1", "section2"]
-robots = "none"
+robots = "noarchive"
 smartTOC = true
 smartTOCHideUnfocusedChildren = true
 
