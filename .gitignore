@@ -3,6 +3,5 @@ public/
 config/old
 __layouts/
 img_db/
-themes/
 dist/
 node_modules/
