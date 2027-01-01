@@ -14,14 +14,16 @@ description = "Projects, tutorials and stuff."
 copyright = "CC BY-NC-SA 4.0"
 
 [params.author]
-bio = "Full Stack Developer. BSc in Computer Science. Passionate about programming. Believes in a more accessible and inclusive internet."
+bio = "Full-Stack Developer and Software Engineering Specialist. BSc in Computer Science. Works with malware detection, network security and cloud computing. Believes in a more accessible and inclusive internet."
 name = "Jessica Patricio"
 image = "img/memoji_apresentation.png"
-headline = "Full Stack Developer"
+headline = "Full-Stack Developer"
 links = [
    { email = "mailto:jessicacacau@gmail.com" },
    { github = "https://github.com/jessicaccp" },
    { linkedin = "https://linkedin.com/in/jessicaccp" },
+   { orcid = "https://orcid.org/0000-0003-1058-8023" },
+   { lattes = "https://busca-cv-lattes.cnpq.br/curriculo/7352332202131411" },
    { instagram = "https://instagram.com/jessica.logs" },
    { lastfm = "https://last.fm/user/nottodayjessica" },
    { flickr = "https://www.flickr.com/photos/jessicaccp/" },

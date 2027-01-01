@@ -1,8 +1,8 @@
 ---
 title: "Resume"
 url: "/resume/"
-description: "Author's resume"
-summary: "Author's resume"
+description: "Jessica Patricio's experience, education, research and publications"
+summary: "Jessica Patricio's experience, education, research and publications"
 date: 2024-02-20
 lastmod: 2024-02-21
 draft: false
@@ -18,47 +18,54 @@ showViews: false
 showZenMode: false
 ---
 
+## Links
+
+- [Lattes CV](https://busca-cv-lattes.cnpq.br/curriculo/7352332202131411)
+- [ORCID](https://orcid.org/0000-0003-1058-8023)
+
 ## Experience
 
-| Company                          | Role                     | Start    | End      | Location          |
-| -------------------------------- | ------------------------ | -------- |--------- | ----------------- |
-|                                  | Full Stack Developer     | Feb 2022 |          | São Paulo, Brazil |
-|                                  | Graphic Artist           | Sep 2020 |          | São Paulo, Brazil |
-| [GESAD](https://uece.br/gesad/)  | Undergraduate Researcher | Aug 2019 | Feb 2020 | Fortaleza, Brazil |
-| [LARCES](https://larces.uece.br) | IT Intern                | Jan 2019 | May 2019 | Fortaleza, Brazil |
-| [LARCES](https://larces.uece.br) | Undergraduate Researcher | Jan 2018 | Jul 2019 | Fortaleza, Brazil |
-| [LARCES](https://larces.uece.br) | R&D Volunteer            | Aug 2017 | Dec 2017 | Fortaleza, Brazil |
+| Company | Role | Start | End |
+| --- | --- | --- | --- |
+| [FUNCAP](https://www.funcap.ce.gov.br/) | Full-Stack Developer | Jul 2026 | present |
+| [CAIS](https://www.institutocais.org.br/) | Full-Stack Developer | May 2026 | present |
+| [IDESCO](https://www.idesco.org.br/) | Full-Stack Developer | Oct 2024 | Mar 2026 |
+| [CNPq](https://www.gov.br/cnpq/pt-br) | DTI-C Research Fellow | Nov 2024 | Oct 2025 |
+| Lilium House | Graphic Artist | Sep 2020 | May 2024 |
+| [UECE](https://uece.br) | Undergraduate Research Fellow | Aug 2019 | Mar 2020 |
+| [RNP](https://www.rnp.br/) | Development Assistant | Jul 2019 | Aug 2019 |
+| [FUNCAP](https://www.funcap.ce.gov.br/) | Undergraduate Research Fellow | Apr 2018 | Mar 2019 |
+| [IEPRO](https://www.iepro.org.br/) | Undergraduate Research Fellow | Jan 2018 | Apr 2018 |
 
 ## Education
 
-| School                                                | Degree                | End        | Location          |
-| ----------------------------------------------------- | --------------------- | ---------- | ----------------- |
-| [University City of São Paulo](https://unicid.edu.br) | BSc, Computer Science | Oct 2023   | São Paulo, Brazil |
-| [State University of Ceará](https://uece.br)          | BSc, Computer Science | Incomplete | Fortaleza, Brazil |
+| School | Degree | Start | End |
+| --- | --- | --- | --- |
+| [FFOCUS](https://www.faculdadefocus.com.br/) | Specialization, Software Analysis and Design | 2026 | In progress |
+| [FFOCUS](https://www.faculdadefocus.com.br/) | Specialization, Software Engineering | 2025 | 2026 |
+| [UNICID](https://unicid.edu.br) | BSc, Computer Science | 2022 | 2023 |
+| [UECE](https://uece.br) | BSc, Computer Science | 2017 | Incomplete |
 
-## Certificates
+## Research
 
-| Name                                                                                             | Organization             | Date     |
-| ------------------------------------------------------------------------------------------------ | ------------------------ | -------- |
-| [Python (Basic) Certificate](https://www.hackerrank.com/certificates/4c022808c1f3)               | HackerRank               | Aug 2023 |
-| [Responsive Web Design](https://freecodecamp.org/certification/jessicaccp/responsive-web-design) | freeCodeCamp             | Aug 2023 |
-| [Programming Fundamentals: Databases](https://www.linkedin.com/learning/certificates/25e369baf22426a9a110de47ffaf0c76b89134ad008d1917e46b70e377dc3de3)                                  | LinkedIn Learning        | Sep 2022 |
-| [EF SET English Certificate 86/100 (C2 Proficient)](https://www.efset.org/cert/bg381V)           | EF Standard English Test | Apr 2022 |
-| [Discover Python](https://www.linkedin.com/learning/certificates/9d245a70f64c7d68989df68ac49ff0f6466a6375cbc9e2c0cec97930ba1209d5) | LinkedIn Learning | Sep 2020 |
-| [HTML: Basic Training](https://www.linkedin.com/learning/certificates/808bcc71c2dafbfcd386f3610c02aba6450f50d5d3fcd8a1133c0279790f0ba9)                                   | LinkedIn Learning       | Aug 2020 |
+Research at LARCES/UECE. Current focus on malware detection, with earlier work on network security, cloud computing and VANETs.
 
+## Publications
+
+- Patricio, J. C. C., Paiva, C. H., Rodrigues, R. L., Lima, V. C., Gomes, R. L. (2025). Malware Detection in Windows Operating Systems Using AI and In-Memory Process Analysis. *14th Latin-American Symposium on Dependable and Secure Computing (LADC 2025)*. Full paper. [DOI](https://doi.org/10.1007/978-3-032-11539-3_18)
+- Patricio, J. C. C., Paiva, C. H., Rodrigues, R. L., Gomes, R. L. (2025). Detecção Inteligente de Malwares em Sistemas Windows. *Anais Estendidos do XXV Simpósio Brasileiro de Cibersegurança (SBSeg 2025)*, 495-496. Extended abstract. [DOI](https://doi.org/10.5753/sbseg_estendido.2025.11786)
+- Freitas, K. S., Lee, M. H. S., Marinho, L. D. B., Patricio, J. C. C., Marques, H. P., Gomes, R. L. (2026). Introdução à Colaboração e Automação com Git, GitHub, GitFlow e CI/CD. *Anais da XXXI Semana Universitária da Universidade Estadual do Ceará*. Extended abstract.
 
 ## Skills
 
-- **Programming**: Python, JavaScript, C, C++, Java
-- **Web**: HTML, CSS, Wordpress, SQL, Apache, Flask
-- **Virtualization**: Docker
-- **Version control**: Git, GitHub, BitBucket
-- **OS**: Linux (Debian, Fedora, Manjaro, CentOS), Windows 11
-- **Office**: Microsoft Excel, Microsoft Word
-- **Image**: Adobe Photoshop, Adobe Illustrator, Adobe Lightroom, GIMP
+- **Backend**: Python, Django, Django REST Framework, FastAPI, Flask, SQLAlchemy, Celery, Redis
+- **Databases**: SQL (PostgreSQL, SQL Server), MongoDB
+- **Frontend**: TypeScript, React, Next.js, Tailwind CSS
+- **Infrastructure**: Docker, Linux, Windows 11
+- **Version control**: Git
+- **Design**: Adobe Photoshop, Adobe Illustrator, Adobe Lightroom, GIMP
 
 ## Languages
 
 - Portuguese fluent
-- English advanced
+- English advanced ([EF SET C2](https://www.efset.org/cert/bg381V))
