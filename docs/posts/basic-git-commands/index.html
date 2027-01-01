@@ -115,7 +115,7 @@
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="posts">
 		<meta property="article:published_time" content="2023-06-28T14:34:30-03:00">
-		<meta property="article:modified_time" content="2024-02-22T00:09:23-03:00">
+		<meta property="article:modified_time" content="2027-01-01T01:15:59-03:00">
 		<meta property="article:tag" content="Git">
 		<meta property="article:tag" content="Shell">
 		<meta property="og:image" content="https://jessicaccp.github.io/posts/basic-git-commands/featured.jpg">
@@ -321,12 +321,12 @@
     "dateCreated": "2023-06-28T14:34:30-03:00",
     "datePublished": "2023-06-28T14:34:30-03:00",
     
-    "dateModified": "2024-02-22T00:09:23-03:00",
+    "dateModified": "2027-01-01T01:15:59-03:00",
     
     "keywords": ["Git","Shell"],
     
     "mainEntityOfPage": "https://jessicaccp.github.io/posts/basic-git-commands/",
-    "wordCount":  409 
+    "wordCount":  695 
   }]
   </script>
 
@@ -998,6 +998,8 @@
   
 
   
+    
+  
 
   
 
@@ -1021,7 +1023,7 @@
   <div class="flex flex-row flex-wrap items-center">
     
     
-      <time datetime="2023-06-28T14:34:30-03:00">28 Jun 2023</time><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">2 mins</span><span class="px-2 text-primary-500">&middot;</span><span class="mb-[2px]">
+      <time datetime="2023-06-28T14:34:30-03:00">28 Jun 2023</time><span class="px-2 text-primary-500">&middot;</span><time datetime="2027-01-01T01:15:59-03:00">Updated: 1 Jan 2027</time><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">4 mins</span><span class="px-2 text-primary-500">&middot;</span><span class="mb-[2px]">
   <span
     id="zen-mode-button"
     class="text-lg hover:text-primary-500"
@@ -1401,9 +1403,11 @@
     <li><a href="#initial-git-settings">Initial Git settings</a></li>
     <li><a href="#starting-a-project">Starting a project</a></li>
     <li><a href="#setting-branches">Setting branches</a></li>
+    <li><a href="#checking-changes">Checking changes</a></li>
     <li><a href="#making-changes">Making changes</a></li>
+    <li><a href="#undoing-changes">Undoing changes</a></li>
     <li><a href="#basics-of-stashing">Basics of stashing</a></li>
-    <li><a href="#synching-local-and-remote-files">Synching local and remote files</a></li>
+    <li><a href="#syncing-local-and-remote-repositories">Syncing local and remote repositories</a></li>
     <li><a href="#references">References</a></li>
   </ul>
 </nav>
@@ -1421,9 +1425,11 @@
     <li><a href="#initial-git-settings">Initial Git settings</a></li>
     <li><a href="#starting-a-project">Starting a project</a></li>
     <li><a href="#setting-branches">Setting branches</a></li>
+    <li><a href="#checking-changes">Checking changes</a></li>
     <li><a href="#making-changes">Making changes</a></li>
+    <li><a href="#undoing-changes">Undoing changes</a></li>
     <li><a href="#basics-of-stashing">Basics of stashing</a></li>
-    <li><a href="#synching-local-and-remote-files">Synching local and remote files</a></li>
+    <li><a href="#syncing-local-and-remote-repositories">Syncing local and remote repositories</a></li>
     <li><a href="#references">References</a></li>
   </ul>
 </nav>
@@ -1556,8 +1562,9 @@
         
 
         <div class="article-content max-w-prose mb-20">
-          <p>Hey! How are you today?</p>
-<p>I was studying some specificies of GitHub and it came to me that I should really understand the basics before going into something harder. So I&rsquo;m writing this post to help me to remember the purpose of these Git commands.</p>
+          <p>Hey!</p>
+<p>Git is part of the daily workflow of most developers. A few commands cover the most common operations, and this post is a quick reference for the ones I use most.</p>
+<p>I wrote it while I was studying Git, so I could remember the purpose of each command. There is a lot more in the Git documentation, but these commands are a good base.</p>
 
 <h2 class="relative group">Initial Git settings
     <div id="initial-git-settings" class="anchor"></div>
@@ -1569,10 +1576,12 @@
     
 </h2>
 <div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git config --global user.name <span class="s2">&#34;Your Name&#34;</span>
-</span></span><span class="line"><span class="cl">$ git config --global user.email <span class="s2">&#34;youraddress@mail.com&#34;</span></span></span></code></pre></div></div>
+</span></span><span class="line"><span class="cl">$ git config --global user.email <span class="s2">&#34;youraddress@mail.com&#34;</span>
+</span></span><span class="line"><span class="cl">$ git config --list</span></span></code></pre></div></div>
 <ol>
-<li>Sets the name for the author of the commits transactions.</li>
-<li>Sets the e-mail for the author of the commits transactions.</li>
+<li>Sets the name used for commits.</li>
+<li>Sets the email used for commits.</li>
+<li>Shows the current Git configuration.</li>
 </ol>
 
 <h2 class="relative group">Starting a project
@@ -1586,11 +1595,13 @@
 </h2>
 <div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git init
 </span></span><span class="line"><span class="cl">$ git clone https://github.com/github-username/repository-name.git
-</span></span><span class="line"><span class="cl">$ git clone git@github.com:github-username/repository-name.git</span></span></code></pre></div></div>
+</span></span><span class="line"><span class="cl">$ git clone git@github.com:github-username/repository-name.git
+</span></span><span class="line"><span class="cl">$ git remote add origin https://github.com/github-username/repository-name.git</span></span></code></pre></div></div>
 <ol>
-<li>Starts a Git repository on a existing directory.</li>
-<li>Downloads an existing repository from GitHub using HTTPS. You&rsquo;ll have to enter your GitHub password.</li>
-<li>Same as 2, but using SSH. You&rsquo;ll have to previously register an SSH Key on your GitHub settings.</li>
+<li>Starts a Git repository in an existing directory.</li>
+<li>Downloads an existing repository from GitHub using HTTPS. You&rsquo;ll authenticate with a personal access token or a credential manager.</li>
+<li>Same as 2, but using SSH. You need to add an SSH key to your GitHub account first.</li>
+<li>Connects a local repository to a remote one. Use this after <code>git init</code> when the remote repository already exists on GitHub.</li>
 </ol>
 
 <h2 class="relative group">Setting branches
@@ -1602,15 +1613,42 @@
     </span>
     
 </h2>
-<div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git branch branch-name
-</span></span><span class="line"><span class="cl">$ git branch -d branch-name
-</span></span><span class="line"><span class="cl">$ git checkout branch-name
-</span></span><span class="line"><span class="cl">$ git merge branch-name</span></span></code></pre></div></div>
+<div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git branch
+</span></span><span class="line"><span class="cl">$ git branch -a
+</span></span><span class="line"><span class="cl">$ git branch branch-name
+</span></span><span class="line"><span class="cl">$ git switch branch-name
+</span></span><span class="line"><span class="cl">$ git switch -c branch-name
+</span></span><span class="line"><span class="cl">$ git merge branch-name
+</span></span><span class="line"><span class="cl">$ git branch -d branch-name</span></span></code></pre></div></div>
 <ol>
+<li>Lists the local branches.</li>
+<li>Lists all branches, including remote-tracking branches.</li>
 <li>Creates a new branch.</li>
-<li>Deletes the branch.</li>
 <li>Switches to the branch.</li>
-<li>Merges the branch &ldquo;branch-name&rdquo; into the current branch. This <a href="https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging"  target="_blank" rel="noreferrer" data-new-tab-note="opens in a new tab">article</a> explains it better.</li>
+<li>Creates a new branch and switches to it.</li>
+<li>Merges the branch into the current branch. This <a href="https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging"  target="_blank" rel="noreferrer" data-new-tab-note="opens in a new tab">article</a> explains it better.</li>
+<li>Deletes the branch. Use <code>-D</code> to force deletion if it isn&rsquo;t merged.</li>
+</ol>
+<p>Modern Git uses <code>git switch</code> for branches and <code>git restore</code> for files. <code>git checkout</code> still works for both.</p>
+
+<h2 class="relative group">Checking changes
+    <div id="checking-changes" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#checking-changes" aria-label="Anchor">#</a>
+    </span>
+    
+</h2>
+<div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git status
+</span></span><span class="line"><span class="cl">$ git diff
+</span></span><span class="line"><span class="cl">$ git diff --staged
+</span></span><span class="line"><span class="cl">$ git log --oneline</span></span></code></pre></div></div>
+<ol>
+<li>Shows the state of the working tree and the staging area.</li>
+<li>Shows the changes that are not staged.</li>
+<li>Shows the changes that are staged.</li>
+<li>Shows the recent commits in a compact format.</li>
 </ol>
 
 <h2 class="relative group">Making changes
@@ -1628,11 +1666,31 @@
 </span></span><span class="line"><span class="cl">$ git rm file-name
 </span></span><span class="line"><span class="cl">$ git commit -m <span class="s2">&#34;Description of the changes made&#34;</span></span></span></code></pre></div></div>
 <ol>
-<li>Adds the changes made on the file to the commit you&rsquo;re creating.</li>
-<li>Same as 1, but adds all the modified files of the directory (recursively) that weren&rsquo;t added before.</li>
-<li>Same as 1, but with multiple files.</li>
-<li>Removes the file from the repository.</li>
-<li>Adds a descriptive message for the modification on the files you added to the commit.</li>
+<li>Stages the changes to the file for the next commit.</li>
+<li>Stages all changes in the current directory and its subdirectories.</li>
+<li>Stages the changes to multiple files.</li>
+<li>Removes the file from the working tree and stages the removal.</li>
+<li>Records the staged changes in a new commit with a message.</li>
+</ol>
+
+<h2 class="relative group">Undoing changes
+    <div id="undoing-changes" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#undoing-changes" aria-label="Anchor">#</a>
+    </span>
+    
+</h2>
+<div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git restore file-name
+</span></span><span class="line"><span class="cl">$ git restore --staged file-name
+</span></span><span class="line"><span class="cl">$ git commit --amend -m <span class="s2">&#34;Description of the changes made&#34;</span>
+</span></span><span class="line"><span class="cl">$ git revert commit-hash</span></span></code></pre></div></div>
+<ol>
+<li>Discards the changes in the working tree. Use with care.</li>
+<li>Removes the file from the staging area, keeping the changes in the working tree.</li>
+<li>Updates the last commit with the staged changes and a new message. Avoid amending commits that have already been pushed.</li>
+<li>Creates a new commit that reverts a previous commit. Use this for commits that have already been pushed.</li>
 </ol>
 
 <h2 class="relative group">Basics of stashing
@@ -1644,34 +1702,40 @@
     </span>
     
 </h2>
-<div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git stash save <span class="s2">&#34;Description of the changes made&#34;</span>
+<div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git stash push -m <span class="s2">&#34;Description of the changes made&#34;</span>
 </span></span><span class="line"><span class="cl">$ git stash list
-</span></span><span class="line"><span class="cl">$ git stash pop</span></span></code></pre></div></div>
+</span></span><span class="line"><span class="cl">$ git stash pop
+</span></span><span class="line"><span class="cl">$ git stash apply</span></span></code></pre></div></div>
 <ol>
-<li>Saves the changes made since the last commit into a stack, so you can return to them later, with no need to commit them yet.</li>
-<li>Shows all the stashed changes.</li>
-<li>Pops the latest changes stashed to the working tree.</li>
+<li>Saves the uncommitted changes into a stack with a description, so you can return to them later.</li>
+<li>Lists the stashes.</li>
+<li>Applies the latest stash and removes it from the stack.</li>
+<li>Applies the latest stash and keeps it on the stack.</li>
 </ol>
 
-<h2 class="relative group">Synching local and remote files
-    <div id="synching-local-and-remote-files" class="anchor"></div>
+<h2 class="relative group">Syncing local and remote repositories
+    <div id="syncing-local-and-remote-repositories" class="anchor"></div>
     
     <span
         class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
-        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#synching-local-and-remote-files" aria-label="Anchor">#</a>
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#syncing-local-and-remote-repositories" aria-label="Anchor">#</a>
     </span>
     
 </h2>
-<div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git pull
-</span></span><span class="line"><span class="cl">$ git push</span></span></code></pre></div></div>
+<div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git remote -v
+</span></span><span class="line"><span class="cl">$ git fetch
+</span></span><span class="line"><span class="cl">$ git pull
+</span></span><span class="line"><span class="cl">$ git push
+</span></span><span class="line"><span class="cl">$ git push -u origin main</span></span></code></pre></div></div>
 <ol>
-<li>Updates the local repository with the new commits from the remote repository.</li>
-<li>Uploads the commits from the local repository to the remote repository.</li>
+<li>Shows the configured remotes.</li>
+<li>Downloads new commits from the remote without merging them into the current branch.</li>
+<li>Downloads and merges the remote changes into the current branch.</li>
+<li>Uploads the local commits to the remote repository.</li>
+<li>Pushes the current branch to <code>origin</code> and sets the upstream branch. Use it on the first push.</li>
 </ol>
-<p><strong>That&rsquo;s it for now.</strong></p>
-<p>There is a whole bunch of other commands on the Git documentation and I think it&rsquo;s important to know about them too, but we&rsquo;ll get there.</p>
-<p>Maybe I&rsquo;ll do a part two.</p>
-<p>Stay safe!</p>
+<p>That&rsquo;s it. These commands cover the everyday workflow: check what changed, stage, commit, branch, stash and sync. There is a lot more in the Git documentation, but this is a good base to start with.</p>
+<p>Happy committing!</p>
 
 <h2 class="relative group">References
     <div id="references" class="anchor"></div>
@@ -1685,6 +1749,7 @@
 <ul>
 <li><a href="https://training.github.com/"  target="_blank" rel="noreferrer" data-new-tab-note="opens in a new tab">Git Cheat Sheets</a></li>
 <li><a href="https://git-scm.com/docs"  target="_blank" rel="noreferrer" data-new-tab-note="opens in a new tab">Git Reference</a></li>
+<li><a href="https://git-scm.com/book/en/v2"  target="_blank" rel="noreferrer" data-new-tab-note="opens in a new tab">Pro Git Book</a></li>
 </ul>
 
           
