@@ -28,4 +28,3 @@ showZenMode: false
     - [eberhard 🖐 grossgasteiger](https://unsplash.com/@eberhardgross)
     - [Félix Besombes](https://unsplash.com/@druks)
 - [Apple](https://www.apple.com): memoji stickers
-- [Firebase](https://firebase.google.com): likes and views
