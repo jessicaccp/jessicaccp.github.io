@@ -1,6 +1,6 @@
 ---
 title: "About"
-slug: "../about"
+url: "/about/"
 # aliases: ""
 date: 2023-06-23T15:22:14-03:00
 lastmod: 2024-02-21

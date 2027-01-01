@@ -1,6 +1,6 @@
 ---
 title: "Resume"
-slug: "../resume"
+url: "/resume/"
 description: "Author's resume"
 summary: "Author's resume"
 date: 2024-02-20

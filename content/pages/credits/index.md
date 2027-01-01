@@ -1,6 +1,6 @@
 ---
 title: "Credits"
-slug: "../credits"
+url: "/credits/"
 description: "Website's credits"
 summary: "Website's credits"
 date: 2024-02-20

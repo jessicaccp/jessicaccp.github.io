@@ -5,7 +5,7 @@ weight = 10
 
 [[main]]
 name = "About"
-pageRef = "about"
+pageRef = "pages/about"
 weight = 20
 
 [[main]]
@@ -15,7 +15,7 @@ weight = 30
 
 [[main]]
 name = "Resume"
-pageRef = "resume"
+pageRef = "pages/resume"
 weight = 40
 
 # [[main]]
@@ -42,5 +42,5 @@ weight = 20
 
 [[footer]]
 name = "Credits"
-pageRef = "credits"
+pageRef = "pages/credits"
 weight = 30
