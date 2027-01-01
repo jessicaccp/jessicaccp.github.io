@@ -3,9 +3,10 @@ title: "Creating a GitHub page using Hugo"
 slug: "creating-a-github-page-using-hugo"
 # aliases: ""
 date: 2023-06-26T22:27:56-03:00
+showDateUpdated: true
 draft: false
-description: "The step by step of publishing a personal GitHub page and managing the content using Hugo"
-summary: "The step by step of publishing a personal GitHub page and managing the content using Hugo"
+description: "A step-by-step guide to publishing a personal GitHub page and managing the content with Hugo"
+summary: "A step-by-step guide to publishing a personal GitHub page and managing the content with Hugo"
 categories:
 - Tutorial
 tags:
@@ -18,77 +19,125 @@ authors:
 
 Hello!
 
+GitHub Pages lets you host a personal website directly from a repository, and Hugo generates the pages from Markdown. This post shows how I set up my own page, from the first repository to the published site.
+
 This is my first post here, so welcome. :)
 
-Today I'm here to share the process of publishing your own personal GitHub page and managing the content using Hugo, the way I did it.
+## Before you start
 
-1. First things first, you'll need a [GitHub](https://github.com/) account.
+You'll need a [GitHub](https://github.com/) account. The repository must be public for GitHub Pages on free plans.
 
-2. Now that you already have one, you'll need to create a repository named `your-username.github.io`. Choose a license, create a readme file, like any other project.
+## Create the repository
 
-3. Open a shell prompt, go to the directory you want to clone your website project and do it.
+Create a repository named `your-username.github.io`. Choose a license and create a README file, like any other project.
+
+Open a shell prompt, go to the directory where you keep your repositories and clone it:
 
 ```bash
 $ cd path/to/my-repositories
 $ git clone git@github.com:your-username/your-username.github.io.git
 ```
 
-4. Go to the repository page on GitHub (something like `https://github.com/your-username/your-username.github.io`) and follow for **Settings**, then **Pages**. Under Branches, select **master**, change the folder to **/docs** and click **Save**. Now, every file you have on `your-username.github.io/docs/` will get published. It'll be the root of your website.
+If you don't have an SSH key configured, use the HTTPS URL instead:
 
-5. You already have a working webpage, now let's take care of Hugo. You'll have to choose [here](https://gohugo.io/installation/) the best way of installing it, according to your operational system. Mine is *MX Linux*, which uses Debian packages, so I installed using the following command:
+```bash
+$ git clone https://github.com/your-username/your-username.github.io.git
+```
+
+## Configure GitHub Pages
+
+Go to the repository page on GitHub, open **Settings**, then **Pages**. Under **Build and deployment**, choose **Deploy from a branch**. Select the branch you use (`main` or `master`) and the `/docs` folder, then click **Save**.
+
+Now every file in `docs/` will be published. It will be the root of your website.
+
+## Install Hugo
+
+Choose the best way to install Hugo for your operating system on the [Hugo installation page](https://gohugo.io/installation/). Mine is *MX Linux*, which uses Debian packages, so I installed it with:
 
 ```bash
 $ sudo apt install hugo
 ```
 
-To check if the installation worked:
+The version in your package manager may be older than the latest release. To check the installation, run:
 
 ```bash
 $ hugo version
 ```
 
-The output must be something like:
+The output will look similar to this, with the version and platform of your installation:
 
-```bash
-$ hugo version
-hugo v0.113.0-085c1b3d614e23d218ebf9daad909deaa2390c9a linux/amd64 BuildDate=2023-06-05T15:04:51Z VendorInfo=gohugoio
+```
+hugo v0.173.2-7d9b685ae3e1024172ea3ad0aea8fc197643b5e6 linux/amd64 BuildDate=2026-12-27T14:59:10Z VendorInfo=gohugoio
 ```
 
-6. Everything okay to the next step. You'll create your local website on the repository you cloned earlier and create some test content pages.
+## Create the site
+
+Go to the repository you cloned and create a Hugo site in it:
 
 ```bash
 $ cd path/to/my-repositories/your-username.github.io
 $ hugo new site . --force
+```
+
+The `--force` flag is needed because the directory already contains the README and other files.
+
+Create some test content:
+
+```bash
 $ hugo new content/test-page/index.md
 $ hugo new content/posts/test-post/index.md
 ```
 
-7. Write something at the end of the .md files you just created. Change the settings too, as you wish. Now let's run a local server.
+## Run the local server
+
+Write something in the `.md` files you just created and change the settings as you wish. Then run:
 
 ```bash
 $ hugo server -D
 ```
 
-Open `localhost:1313` on your browser and *ta-da!* You have your running local server. The `-D` on the last command is for locally showing the pages marked as `draft: true`. These pages will not be available when you generate your HTML content.
+Open `http://localhost:1313` in your browser. The `-D` flag shows pages marked as `draft: true`. These pages will not be available when you generate your HTML content.
 
-8. Before pushing the changes, you'll have to locate the `config.toml` or `hugo.toml` file. On this file you can set all the parameters of your website. For the GitHub page to work, at first, you'll have to at least set:
+## Configure the site
+
+Before pushing, locate `config.toml` or `hugo.toml`. In this file, set at least:
 
 ```toml
 baseURL = "https://your-username.github.io/"
 publishDir = "docs"
 ```
 
-9. So it's time. Write a new post, like I teached you. Set the file to `draft: false` and save. Everytime you run the command `hugo` on your site directory, the HTML content will be generated under `/docs` based on the content you previously created and didn't set as draft.
+The `baseURL` must match the final URL of your site. The `publishDir` tells Hugo to generate the site in `docs/`.
+
+Create an empty `.nojekyll` file in the `static` directory so GitHub Pages serves the Hugo output without processing it with Jekyll:
+
+```bash
+$ touch static/.nojekyll
+```
+
+Hugo copies the file to `docs/.nojekyll` when it builds the site.
+
+## Publish
+
+Write a new post, set the file to `draft: false` and save. Every time you run `hugo` in the site directory, the HTML is generated under `docs/` from the content you created and didn't mark as draft:
 
 ```bash
 $ hugo
 $ git add .
-$ git commit -m "write your commit here"
+$ git commit -m "Publish initial Hugo site"
 $ git push
 ```
 
-Wait a little. Soon your GitHub page we'll be live, under `https://your-username.github.io`. **And that's it!**
+Wait a little. Soon your GitHub page will be live at `https://your-username.github.io`.
 
-Create a portfolio, a blog, whatever you want. Have fun.
+That's it. To update the site, edit the content, run `hugo`, commit the changes and push again.
 
-You can check [Hugo documentation](https://gohugo.io/getting-started/) for more ways of setting and customizing your page.
+Create a portfolio, a blog, whatever you want.
+
+Happy building!
+
+## References
+
+- [Hugo documentation](https://gohugo.io/getting-started/)
+- [Hugo installation](https://gohugo.io/installation/)
+- [GitHub Pages documentation](https://docs.github.com/en/pages)
