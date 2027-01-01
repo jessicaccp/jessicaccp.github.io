@@ -26,7 +26,7 @@ googleAnalytics = "G-5HW91DBCF7"
 enable = true
 
 [pagination]
-pagerSize = 5
+pagerSize = 6
 
 [imaging]
 anchor = 'Center'
