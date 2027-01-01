@@ -3,6 +3,7 @@ title: "Standards for Git commit messages"
 slug: "standards-for-git-commit-messages"
 # aliases: ""
 date: 2023-07-26T11:31:38-03:00
+showDateUpdated: true
 draft: false
 description: "Suggested practices for writing good Git commit messages"
 summary: "Suggested practices for writing good Git commit messages"
@@ -18,72 +19,99 @@ authors:
 
 Hi!
 
-I'm trying to improve my Git skills and, while I was searching about standards and good practices, especially on how to write a good commit message, I came across the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/). Basically, they suggest a set of rules that makes it easier to keep track of commit history just by reading the subjects.
+A commit message is part of the project's history. [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) gives a simple structure for them, and this post is my summary of it: the structure, the common types and the conventions that make a commit history easier to read.
 
-There are variations of these rules, that change according to the company. I gathered information about some similar suggested structures and wrote everything below, so I have a base I can start to work with.
+There are variations of these rules, which change from team to team. I gathered the common parts and added examples, so I have a base I can use in my projects.
 
 ## Suggested structure
 
 ```
-[type]([optional scope]): [description]
-[blank line]
+<type>[optional scope]: <description>
+
 [optional body]
-[blank line]
-[optional footer]
+
+[optional footer(s)]
 ```
 
-### Some rules
+### Some rules and conventions
 
-- No line can be longer than 72 characters (some references say 80, 100... so it changes)
-- The first line must be in lowercase and without punctuation at the end (some say to use a capital letter, but mostly say not to)
-- Body and footer start with a capital letter
-- There must be a blank line between description and body and between body and footer
-- Write all in imperative, present tense, e.g., use fix, not fixed nor fixes
-- Be objective and don't write something more than once, remember the body is optional
+- Keep the subject short. A common rule is about 50 characters for the subject and wrap the body at 72. Some guides use 80 or 100; choose one limit for the project.
+- Write the description in the imperative, present tense: `fix`, not `fixed` or `fixes`.
+- Angular and the Conventional Commits examples use a lowercase description without a final period. Other guides, like Tim Pope's, capitalize the subject. Pick one convention for the project.
+- Leave a blank line between the description and the body, and between the body and the footer.
+- Be objective and don't repeat what the diff already shows. The body is optional.
 
 ### Type
 
-A list of recommended types include:
+Conventional Commits gives special meaning to `fix` and `feat`; other types are allowed. The list below follows the Angular convention, which is widely used:
 
-- `BREAKING CHANGE` or `type!`: A breaking API change. May be used in the type or as an entry in the footer. It can be used as part of commits of any type by using `!` after the type name, e.g., `feat!`, `fix!`.
 - `build`: Changes that affect the build system or external dependencies.
-- `chore`: Changes that do not relate to a fix or feature and don't modify scr or test files e.g. updating dependencies.
+- `chore`: Changes that do not relate to a fix or feature and don't modify `src` or test files, e.g. updating dependencies.
 - `ci`: Changes to continuous integration configuration files and scripts.
 - `docs`: Documentation changes such as the README or other markdown files.
 - `feat`: A new feature.
 - `fix`: A bug fix.
 - `perf`: A code change that improves performance.
 - `refactor`: A code change that neither fixes a bug nor adds a feature.
-- `revert`: Reverts a previous commit. The description must include the header of the reverted commit and the body/footer must contain its SHA.
-- `style`: Changes that don't affect the meaning of the code, e.g., blankspaces, formatting, missing semi-colons.
+- `revert`: Reverts a previous commit. A common format starts with `revert:` followed by the reverted commit's subject, with the reverted SHA in a footer, for example `Refs: 676104e`.
+- `style`: Changes that don't affect the meaning of the code, e.g. whitespace, formatting, missing semicolons.
 - `test`: Adding missing tests or correcting existing ones.
 
-It should be all in lowercase (except for BREAKING CHANGE) and followed by `:` or `(scope)`, without blankspaces. Feel free to use other types or to rename these, if it fits your project.
+The type is lowercase and is followed by an optional scope in parentheses and a colon, for example `feat(parser):` or `fix:`. Do not add a space before the colon. Feel free to use other types or to rename these, if it fits your project.
 
 ### Scope
 
-A noun describing a section of the codebase. Optional.
+A noun describing a section of the codebase, in parentheses. Optional. For example, `fix(auth):` uses the scope `auth`.
 
 ### Description
 
-A short summary of the code changes. In the imperative, present tense, without capitalized first letter and no punctuation at the end.
+A short summary of the code changes. Use the imperative, present tense, without a capitalized first letter and without punctuation at the end. Conventional Commits requires the description to follow the colon and space; the lowercase and no-period rules are common conventions.
 
 ### Body
 
-Additional contextual information about the code changes, such as the changes made, the motivation and what was the original problem. Do not explain the implementation, but the background and reasoning. Must begin with one blank line after the description. It may consist of any number of newline separated paragraphs. Also in the imperative, present tense.
+Additional contextual information about the code changes, such as what changed and why. The diff already shows the implementation, so focus on the motivation and the original problem. It must begin with one blank line after the description and may consist of any number of newline-separated paragraphs. Some teams also write it in the imperative, present tense.
 
 ### Footer
 
-It changes from one reference to another. Conventional Commits say it must have word tokens with hyphen (-) instead of whitespaces characters followed by a string, e.g., "Reviewd-by: John Doe", "Reference: #1234". But I also read that it can be written as an closing reference to an issue, for example. It changes. Must begin with one blank line after the body.
+The footer is optional and starts one blank line after the body, or after the description if there is no body. It is used for issue references and breaking change notes. A footer token uses a hyphen instead of spaces, for example `Reviewed-by: John Doe`. You can also close an issue with `Closes #123`.
 
-That's it. Let's improve the readability of our commits.
+### Breaking changes
 
-Stay safe!
+A breaking change can be marked with `!` after the type or scope, for example `feat!: drop support for Node 18` or `feat(api)!: change the response format`. It can also be described in a `BREAKING CHANGE:` footer. Conventional Commits treats `BREAKING CHANGE` as a footer token, not as a type.
+
+## Examples
+
+```
+feat(parser): add support for multiline strings
+```
+
+```
+fix(auth): reject expired tokens
+```
+
+```
+fix(api): handle empty pagination cursor
+
+Return an empty page instead of a server error when the cursor is empty.
+
+Closes #123
+```
+
+```
+feat: allow provided config object to extend other configs
+
+BREAKING CHANGE: `extends` key in config file is now used for extending other config files
+```
+
+That's it. There is no single right set of rules, so pick the ones that fit your project and keep them consistent. I hope this gives you a base to start with.
+
+Happy committing!
 
 ## References
 
 - [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/)
 - [Angular: Contributing to Angular - Commit Message Guidelines](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#-commit-message-guidelines)
+- [A Note About Git Commit Messages](https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
 - [How to Write Better Git Commit Messages – A Step-By-Step Guide](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/)
 - [How to Write Good Commit Messages: A Practical Git Guide](https://www.freecodecamp.org/news/writing-good-commit-messages-a-practical-guide/)
 - [Git Commit Message Standard](https://gist.github.com/turbo/efb8d57c145e00dc38907f9526b60f17)
