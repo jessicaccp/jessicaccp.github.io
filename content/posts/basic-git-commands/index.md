@@ -27,6 +27,17 @@ Git is part of the daily workflow of most developers. A few commands cover the m
 
 I wrote it while I was studying Git, so I could remember the purpose of each command. There is a lot more in the Git documentation, but these commands are a good base.
 
+The flow between the areas Git works with is:
+
+```mermaid
+flowchart LR
+  W["Working tree"] -->|git add| S["Staging area"]
+  S -->|git commit| L["Local repository"]
+  L -->|git push| R["Remote repository"]
+  R -->|git fetch| L
+  R -->|git pull| W
+```
+
 ## Initial Git settings
 
 ```bash
@@ -114,10 +125,16 @@ $ git commit --amend -m "Description of the changes made"
 $ git revert commit-hash
 ```
 
-1. Discards the changes in the working tree. Use with care.
+1. Discards the changes in the working tree.
 2. Removes the file from the staging area, keeping the changes in the working tree.
-3. Updates the last commit with the staged changes and a new message. Avoid amending commits that have already been pushed.
+3. Updates the last commit with the staged changes and a new message.
 4. Creates a new commit that reverts a previous commit. Use this for commits that have already been pushed.
+
+> [!CAUTION]
+> `git restore` discards changes in the working tree. Use it with care.
+
+> [!WARNING]
+> Avoid amending commits that have already been pushed.
 
 ## Basics of stashing
 

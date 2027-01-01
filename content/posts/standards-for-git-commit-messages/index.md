@@ -25,7 +25,7 @@ There are variations of these rules, which change from team to team. I gathered 
 
 ## Suggested structure
 
-```
+```text {title="Commit message structure" hl_lines=[3,5]}
 <type>[optional scope]: <description>
 
 [optional body]
@@ -57,7 +57,10 @@ Conventional Commits gives special meaning to `fix` and `feat`; other types are 
 - `style`: Changes that don't affect the meaning of the code, e.g. whitespace, formatting, missing semicolons.
 - `test`: Adding missing tests or correcting existing ones.
 
-The type is lowercase and is followed by an optional scope in parentheses and a colon, for example `feat(parser):` or `fix:`. Do not add a space before the colon. Feel free to use other types or to rename these, if it fits your project.
+The type is lowercase and is followed by an optional scope in parentheses and a colon, for example `feat(parser):` or `fix:`. Feel free to use other types or to rename these, if it fits your project.
+
+> [!IMPORTANT]
+> Do not add a space before the colon.
 
 ### Scope
 
@@ -77,19 +80,22 @@ The footer is optional and starts one blank line after the body, or after the de
 
 ### Breaking changes
 
-A breaking change can be marked with `!` after the type or scope, for example `feat!: drop support for Node 18` or `feat(api)!: change the response format`. It can also be described in a `BREAKING CHANGE:` footer. Conventional Commits treats `BREAKING CHANGE` as a footer token, not as a type.
+A breaking change can be marked with `!` after the type or scope, for example `feat!: drop support for Node 18` or `feat(api)!: change the response format`. It can also be described in a `BREAKING CHANGE:` footer.
+
+> [!NOTE]
+> Conventional Commits treats `BREAKING CHANGE` as a footer token, not as a type.
 
 ## Examples
 
-```
+```text {title="feat"}
 feat(parser): add support for multiline strings
 ```
 
-```
+```text {title="fix"}
 fix(auth): reject expired tokens
 ```
 
-```
+```text {title="fix with body and footer"}
 fix(api): handle empty pagination cursor
 
 Return an empty page instead of a server error when the cursor is empty.
@@ -97,7 +103,7 @@ Return an empty page instead of a server error when the cursor is empty.
 Closes #123
 ```
 
-```
+```text {title="breaking change"}
 feat: allow provided config object to extend other configs
 
 BREAKING CHANGE: `extends` key in config file is now used for extending other config files

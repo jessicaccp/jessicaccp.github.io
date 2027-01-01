@@ -30,6 +30,17 @@ Virtualenv is a tool for creating these environments. It has its own installatio
 
 Python 3.3+ also includes [venv](https://docs.python.org/3/library/venv.html), which covers the basic use case. On Debian or Ubuntu, you may need `sudo apt install python3-venv` to use it. If you only need a simple environment, `python3 -m venv venv` is enough. This post uses `virtualenv`, a third-party alternative.
 
+The workflow in this post is:
+
+```mermaid
+flowchart LR
+  A["Install virtualenv"] --> B["Create venv"]
+  B --> C["Activate venv"]
+  C --> D["Install packages"]
+  D --> E["Freeze requirements"]
+  C --> F["Deactivate"]
+```
+
 ## Installation
 
 On Debian or Ubuntu, install `pip` first:
@@ -44,7 +55,9 @@ Prefer to use `python3 -m pip` instead of just `pip`, as the Python documentatio
 
 You may see a warning like this (the path and versions depend on your system):
 
-> WARNING: The scripts pip, pip3 and pip3.10 are installed in '/home/your-user/.local/bin' which is not on PATH. Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+```text {title="pip warning"}
+WARNING: The scripts pip, pip3 and pip3.10 are installed in '/home/your-user/.local/bin' which is not on PATH. Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+```
 
 If you're using Bash on Linux, add that directory to your PATH in `~/.bashrc` and reload the file:
 
@@ -71,7 +84,8 @@ $ source venv/bin/activate
 
 It'll show something like `(venv)` next to your user on the shell prompt. On Windows, the activation script is `venv\Scripts\activate`.
 
-If you're using Git, don't forget to add the folder to `.gitignore`:
+> [!TIP]
+> If you're using Git, add the environment folder to `.gitignore`:
 
 ```bash
 $ echo 'venv' >> .gitignore
@@ -106,7 +120,8 @@ $ python3 -m pip install package_name
 $ python3 -m pip install package_name==0.3
 ```
 
-Do not use `--user` inside a virtual environment. The active environment already isolates the packages; `--user` would install outside it.
+> [!WARNING]
+> Do not use `--user` inside a virtual environment. The active environment already isolates the packages; `--user` would install outside it.
 
 After installing a package, update the requirements file again.
 

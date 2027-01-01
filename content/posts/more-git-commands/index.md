@@ -32,7 +32,7 @@ A merge conflict happens when two branches change the same lines, or when one br
 
 Run `git status` to see the conflicted files. Open one of them and you will find markers like this:
 
-```
+```text {title="Conflict markers"}
 <<<<<<< HEAD
 content from the current branch
 =======
@@ -69,7 +69,7 @@ flowchart TD
 
 Rebase moves a branch's commits on top of another branch. It creates a linear history, but it rewrites the commits.
 
-```
+```text {title="Rebase"}
 before:
 A---B---C  main
      \
@@ -107,7 +107,10 @@ Interactive rebase lets you edit the last commits:
 $ git rebase -i HEAD~3
 ```
 
-The editor lists the last three commits. You can `pick`, `reword`, `squash` or `drop` them. Avoid rebasing commits that have already been pushed to a shared branch.
+The editor lists the last three commits. You can `pick`, `reword`, `squash` or `drop` them.
+
+> [!WARNING]
+> Avoid rebasing commits that have already been pushed to a shared branch.
 
 | Command | History | When to use |
 | --- | --- | --- |
@@ -137,7 +140,7 @@ $ git cherry-pick --abort
 
 The diagram below shows a commit from `feature` being applied to `main`:
 
-```
+```text {title="Cherry-pick"}
 A---B---C  main
      \
       D---E  feature
@@ -155,7 +158,7 @@ $ git reflog
 
 The output lists the recent positions of `HEAD`:
 
-```
+```text {title="Reflog output"}
 a1b2c3d HEAD@{0}: reset: moving to HEAD~1
 e4f5g6h HEAD@{1}: commit: Add new feature
 ```
@@ -166,7 +169,8 @@ To recover a commit, create a branch at the commit hash:
 $ git switch -c recovered e4f5g6h
 ```
 
-The reflog is local and temporary. It is not a backup.
+> [!WARNING]
+> The reflog is local and temporary. It is not a backup.
 
 ## Tags
 
@@ -184,7 +188,18 @@ $ git push origin v1.0.0
 3. Creates an annotated tag with a message.
 4. Pushes the tag to the remote.
 
-To push all tags, use `git push --tags`. To delete a local tag, use `git tag -d v1.0.0`; to delete a remote tag, use `git push origin --delete v1.0.0`.
+To push all tags, run:
+
+```bash
+$ git push --tags
+```
+
+To delete a tag locally and remotely, run:
+
+```bash
+$ git tag -d v1.0.0
+$ git push origin --delete v1.0.0
+```
 
 ## Bisect
 

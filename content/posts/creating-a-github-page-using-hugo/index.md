@@ -25,7 +25,10 @@ This is my first post here, so welcome. :)
 
 ## Before you start
 
-You'll need a [GitHub](https://github.com/) account. The repository must be public for GitHub Pages on free plans.
+You'll need a [GitHub](https://github.com/) account.
+
+> [!IMPORTANT]
+> The repository must be public for GitHub Pages on free plans.
 
 ## Create the repository
 
@@ -66,7 +69,7 @@ $ hugo version
 
 The output will look similar to this, with the version and platform of your installation:
 
-```
+```text {title="hugo version"}
 hugo v0.173.2-7d9b685ae3e1024172ea3ad0aea8fc197643b5e6 linux/amd64 BuildDate=2026-12-27T14:59:10Z VendorInfo=gohugoio
 ```
 
@@ -102,12 +105,15 @@ Open `http://localhost:1313` in your browser. The `-D` flag shows pages marked a
 
 Before pushing, locate `config.toml` or `hugo.toml`. In this file, set at least:
 
-```toml
+```toml {title="hugo.toml"}
 baseURL = "https://your-username.github.io/"
 publishDir = "docs"
 ```
 
-The `baseURL` must match the final URL of your site. The `publishDir` tells Hugo to generate the site in `docs/`.
+> [!IMPORTANT]
+> The `baseURL` must match the final URL of your site.
+
+The `publishDir` tells Hugo to generate the site in `docs/`.
 
 Create an empty `.nojekyll` file in the `static` directory so GitHub Pages serves the Hugo output without processing it with Jekyll:
 
@@ -118,6 +124,16 @@ $ touch static/.nojekyll
 Hugo copies the file to `docs/.nojekyll` when it builds the site.
 
 ## Publish
+
+The publishing flow is:
+
+```mermaid
+flowchart LR
+  A["Markdown content"] --> B["hugo build"]
+  B --> C["docs/"]
+  C -->|git push| D["GitHub repository"]
+  D --> E["GitHub Pages"]
+```
 
 Write a new post, set the file to `draft: false` and save. Every time you run `hugo` in the site directory, the HTML is generated under `docs/` from the content you created and didn't mark as draft:
 
