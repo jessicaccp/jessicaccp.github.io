@@ -3,6 +3,7 @@ title: "Using virtualenv in Python"
 slug: "using-virtualenv-in-python"
 # aliases: ""
 date: 2023-07-03T14:18:30-03:00
+showDateUpdated: true
 draft: false
 description: "Creating and managing a virtual environment in Python"
 summary: "Creating and managing a virtual environment in Python"
@@ -21,98 +22,101 @@ authors:
 
 ## About virtualenv
 
-Hello, you!
+Hi!
 
-Virtualenv is a tool to create isolated environments in Python. With a virtual environment, you don't have to install packages globally, so it helps to reduce compatibility issues.
+Installing Python packages globally can cause compatibility problems between projects. A virtual environment isolates a project's dependencies, so they don't interfere with each other.
 
-It has its own installation directories and doesn't share libraries even with other virtualenv environments.
+Virtualenv is a tool for creating these environments. It has its own installation directories and doesn't share libraries with other virtual environments.
+
+Python 3.3+ also includes [venv](https://docs.python.org/3/library/venv.html), which covers the basic use case. On Debian or Ubuntu, you may need `sudo apt install python3-venv` to use it. If you only need a simple environment, `python3 -m venv venv` is enough. This post uses `virtualenv`, a third-party alternative.
 
 ## Installation
 
-First, install `pip`. Make sure you have it upgraded. Next, install `virtualenv`. Prefer to use `python3 -m pip` instead of just `pip`, as the Python documentation suggests.
+On Debian or Ubuntu, install `pip` first:
 
 ```bash
-$ sudo apt install pip
+$ sudo apt install python3-pip
 $ python3 -m pip install --upgrade pip
 $ python3 -m pip install virtualenv
 ```
 
-You may end up receiving a message similar to this:
+Prefer to use `python3 -m pip` instead of just `pip`, as the Python documentation suggests.
 
-> WARNING: The scripts pip, pip3, pip3.10 and pip3.9 are installed in '/home/jessica/.local/bin' which is not on PATH. Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+You may see a warning like this (the path and versions depend on your system):
 
-If you're using Bash on Linux, all you need to do is to export the path to your `~/.bashrc` file and reload it.
+> WARNING: The scripts pip, pip3 and pip3.10 are installed in '/home/your-user/.local/bin' which is not on PATH. Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+
+If you're using Bash on Linux, add that directory to your PATH in `~/.bashrc` and reload the file:
 
 ```bash
-$ echo -e 'export PATH="$PATH:/home/jessica/.local/bin"' >> /home/jessica/.bashrc
-$ source /home/jessica/.bashrc
+$ echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
+$ source ~/.bashrc
 ```
 
-Next time you run pip, you'll not get the message anymore.
+After reloading the shell, the warning should be gone.
 
 ## Setting the environment
 
-Go to your project's directory. We'll set the virtual envorinment and call it `venv`.
+Go to your project's directory. We'll create the virtual environment and call it `venv`.
 
 ```bash
 $ python3 -m virtualenv venv
 ```
 
-Your venv is set and there should be a folder inside your project named `venv`. So, whenever you want to activate the environment, you just have to use the activate script.
+Your venv is set and there should be a folder inside your project named `venv`. Whenever you want to activate the environment, use the activate script:
 
 ```bash
 $ source venv/bin/activate
 ```
 
-It'll show something like `(venv)` next to your user on the shell prompt.
+It'll show something like `(venv)` next to your user on the shell prompt. On Windows, the activation script is `venv\Scripts\activate`.
 
-If you're using git, don't forget to add the folder to gitignore.
+If you're using Git, don't forget to add the folder to `.gitignore`:
 
 ```bash
 $ echo 'venv' >> .gitignore
 ```
 
-As you finish installing packages to your project, you must generate their info to the requirements file.
+As you install packages, you can record their exact versions in a requirements file:
 
 ```bash
 $ python3 -m pip freeze > requirements.txt
 ```
 
-So if you need to run the venv on another system, as you install pip and virtualenv again, you'll just need one command to install all the requirements for your project.
+On another machine, create and activate a virtual environment and install the requirements with:
 
 ```bash
 $ python3 -m pip install -r requirements.txt
 ```
 
-If you finish and want to exit the environment, just go to the root of the project and use the deactivate script.
+To leave the environment, run:
 
 ```bash
 $ deactivate
 ```
 
-For now, that's it. Pretty simple and very much useful.
-
 ## Installing packages
 
-You can have a look at [PyPi](https://pypi.org/search/) and explore the existing packages you now can use with your project in a simpler way, without worrying if you have every package installed on your system.
+You can have a look at [PyPI](https://pypi.org/search/) and explore the packages you can use in your project without worrying about every package installed on your system.
 
-Having the environment activated, you can install a package by using the first command below. You can also install a specific version of the package.
+With the environment activated, install a package with the command below. You can also install a specific version:
 
 ```bash
-$ python3 -m pip install --user package_name
-$ python3 -m pip install --user package_name==0.3
+$ python3 -m pip install package_name
+$ python3 -m pip install package_name==0.3
 ```
 
-The `--user` is needed to install the packages isolated to the current user.
+Do not use `--user` inside a virtual environment. The active environment already isolates the packages; `--user` would install outside it.
 
-After installing a package, remember to update the requirements file.
+After installing a package, update the requirements file again.
 
-And you're set, I think. You can look for further information on the [virtualenv documentation](https://virtualenv.pypa.io/en/latest/installation.html).
+That's it. Activate the environment before installing dependencies, and keep `requirements.txt` updated so the project can be recreated elsewhere.
 
-Hope it helps.
+Happy coding!
 
 ## References
 
 - [Virtualenv](https://virtualenv.pypa.io/en/latest/)
+- [venv documentation](https://docs.python.org/3/library/venv.html)
 - [Python Packaging User Guide](https://packaging.python.org/en/latest/tutorials/installing-packages/)
-- [pip documentation](https://pip.pypa.io/en/latest/user_guide/#user-installs)
+- [pip documentation](https://pip.pypa.io/en/latest/user_guide/)
