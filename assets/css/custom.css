@@ -1,0 +1,10 @@
+/* Pages without a table of contents fill the same content width as the header and footer. */
+.article-layout[data-toc="false"] {
+  --article-width: 100%;
+}
+
+/* List, taxonomy, and term descriptions without a TOC align with the full-width content. */
+main > section.prose > div.max-w-prose:first-child {
+  max-width: none;
+  width: 100%;
+}
