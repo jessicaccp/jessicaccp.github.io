@@ -115,7 +115,7 @@
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="posts">
 		<meta property="article:published_time" content="2027-01-01T01:30:00-03:00">
-		<meta property="article:modified_time" content="2027-01-01T01:46:27-03:00">
+		<meta property="article:modified_time" content="2027-01-01T16:49:02-03:00">
 		<meta property="article:tag" content="Git">
 		<meta property="article:tag" content="Shell">
 		<meta property="og:image" content="https://jessicaccp.github.io/posts/more-git-commands/featured.jpg">
@@ -335,12 +335,12 @@
     "dateCreated": "2027-01-01T01:30:00-03:00",
     "datePublished": "2027-01-01T01:30:00-03:00",
     
-    "dateModified": "2027-01-01T01:46:27-03:00",
+    "dateModified": "2027-01-01T16:49:02-03:00",
     
     "keywords": ["Git","Shell"],
     
     "mainEntityOfPage": "https://jessicaccp.github.io/posts/more-git-commands/",
-    "wordCount":  719 
+    "wordCount":  726 
   },
   {
     "@context": "https://schema.org",
@@ -1872,7 +1872,7 @@
 </h2>
 <p>A merge conflict happens when two branches change the same lines, or when one branch deletes a file that the other modified. Git stops the merge and asks you to decide.</p>
 <p>Run <code>git status</code> to see the conflicted files. Open one of them and you will find markers like this:</p>
-<div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD
+<div class="highlight-wrapper"><div class="codeblock-title">Conflict markers</div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD
 </span></span><span class="line"><span class="cl">content from the current branch
 </span></span><span class="line"><span class="cl">=======
 </span></span><span class="line"><span class="cl">content from the branch being merged
@@ -1901,7 +1901,7 @@
     
 </h2>
 <p>Rebase moves a branch&rsquo;s commits on top of another branch. It creates a linear history, but it rewrites the commits.</p>
-<div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">before:
+<div class="highlight-wrapper"><div class="codeblock-title">Rebase</div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">before:
 </span></span><span class="line"><span class="cl">A---B---C  main
 </span></span><span class="line"><span class="cl">     \
 </span></span><span class="line"><span class="cl">      D---E  feature
@@ -1920,8 +1920,15 @@
 <div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git rebase --abort</span></span></code></pre></div></div>
 <p>Interactive rebase lets you edit the last commits:</p>
 <div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git rebase -i HEAD~3</span></span></code></pre></div></div>
-<p>The editor lists the last three commits. You can <code>pick</code>, <code>reword</code>, <code>squash</code> or <code>drop</code> them. Avoid rebasing commits that have already been pushed to a shared branch.</p>
-<table>
+<p>The editor lists the last three commits. You can <code>pick</code>, <code>reword</code>, <code>squash</code> or <code>drop</code> them.</p>
+<div class="admonition relative overflow-hidden rounded-lg border-l-4 my-3 px-4 py-3 shadow-sm" data-type="warning">
+      <div class="flex items-center gap-2 font-semibold text-inherit">
+        <div class="flex shrink-0 h-5 w-5 items-center justify-center text-lg"><span class="relative block icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M506.3 417l-213.3-364c-16.33-28-57.54-28-73.98 0l-213.2 364C-10.59 444.9 9.849 480 42.74 480h426.6C502.1 480 522.6 445 506.3 417zM232 168c0-13.25 10.75-24 24-24S280 154.8 280 168v128c0 13.25-10.75 24-23.1 24S232 309.3 232 296V168zM256 416c-17.36 0-31.44-14.08-31.44-31.44c0-17.36 14.07-31.44 31.44-31.44s31.44 14.08 31.44 31.44C287.4 401.9 273.4 416 256 416z"/></svg>
+</span></div>
+        <div class="grow">
+          Warning
+        </div>
+      </div><div class="admonition-content mt-3 text-base leading-relaxed text-inherit"><p>Avoid rebasing commits that have already been pushed to a shared branch.</p></div></div><table>
 	<thead>
 			<tr>
 					<th>Command</th>
@@ -1960,7 +1967,7 @@
 <p>To cancel:</p>
 <div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git cherry-pick --abort</span></span></code></pre></div></div>
 <p>The diagram below shows a commit from <code>feature</code> being applied to <code>main</code>:</p>
-<div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">A---B---C  main
+<div class="highlight-wrapper"><div class="codeblock-title">Cherry-pick</div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">A---B---C  main
 </span></span><span class="line"><span class="cl">     \
 </span></span><span class="line"><span class="cl">      D---E  feature
 </span></span><span class="line"><span class="cl">
@@ -1978,12 +1985,18 @@
 <p>Reflog records where <code>HEAD</code> and branches have been. It is useful to recover commits after a reset, a rebase or a deleted branch. Run:</p>
 <div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git reflog</span></span></code></pre></div></div>
 <p>The output lists the recent positions of <code>HEAD</code>:</p>
-<div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">a1b2c3d HEAD@{0}: reset: moving to HEAD~1
+<div class="highlight-wrapper"><div class="codeblock-title">Reflog output</div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">a1b2c3d HEAD@{0}: reset: moving to HEAD~1
 </span></span><span class="line"><span class="cl">e4f5g6h HEAD@{1}: commit: Add new feature</span></span></code></pre></div></div>
 <p>To recover a commit, create a branch at the commit hash:</p>
 <div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git switch -c recovered e4f5g6h</span></span></code></pre></div></div>
-<p>The reflog is local and temporary. It is not a backup.</p>
-
+<div class="admonition relative overflow-hidden rounded-lg border-l-4 my-3 px-4 py-3 shadow-sm" data-type="warning">
+      <div class="flex items-center gap-2 font-semibold text-inherit">
+        <div class="flex shrink-0 h-5 w-5 items-center justify-center text-lg"><span class="relative block icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M506.3 417l-213.3-364c-16.33-28-57.54-28-73.98 0l-213.2 364C-10.59 444.9 9.849 480 42.74 480h426.6C502.1 480 522.6 445 506.3 417zM232 168c0-13.25 10.75-24 24-24S280 154.8 280 168v128c0 13.25-10.75 24-23.1 24S232 309.3 232 296V168zM256 416c-17.36 0-31.44-14.08-31.44-31.44c0-17.36 14.07-31.44 31.44-31.44s31.44 14.08 31.44 31.44C287.4 401.9 273.4 416 256 416z"/></svg>
+</span></div>
+        <div class="grow">
+          Warning
+        </div>
+      </div><div class="admonition-content mt-3 text-base leading-relaxed text-inherit"><p>The reflog is local and temporary. It is not a backup.</p></div></div>
 <h2 class="relative group">Tags
     <div id="tags" class="anchor"></div>
     
@@ -2004,7 +2017,11 @@
 <li>Creates an annotated tag with a message.</li>
 <li>Pushes the tag to the remote.</li>
 </ol>
-<p>To push all tags, use <code>git push --tags</code>. To delete a local tag, use <code>git tag -d v1.0.0</code>; to delete a remote tag, use <code>git push origin --delete v1.0.0</code>.</p>
+<p>To push all tags, run:</p>
+<div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git push --tags</span></span></code></pre></div></div>
+<p>To delete a tag locally and remotely, run:</p>
+<div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ git tag -d v1.0.0
+</span></span><span class="line"><span class="cl">$ git push origin --delete v1.0.0</span></span></code></pre></div></div>
 
 <h2 class="relative group">Bisect
     <div id="bisect" class="anchor"></div>
@@ -2332,7 +2349,7 @@
   <div class="flex flex-row flex-wrap items-center">
     
     
-      <time datetime="2023-06-28T14:34:30-03:00">28 Jun 2023</time><span class="px-2 text-primary-500">&middot;</span><time datetime="2027-01-01T01:46:27-03:00">Updated: 1 Jan 2027</time><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">4 mins</span>
+      <time datetime="2023-06-28T14:34:30-03:00">28 Jun 2023</time><span class="px-2 text-primary-500">&middot;</span><time datetime="2027-01-01T16:49:02-03:00">Updated: 1 Jan 2027</time><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">4 mins</span>
     
 
     
@@ -2587,7 +2604,7 @@
   <div class="flex flex-row flex-wrap items-center">
     
     
-      <time datetime="2023-07-26T11:31:38-03:00">26 Jul 2023</time><span class="px-2 text-primary-500">&middot;</span><time datetime="2027-01-01T01:02:14-03:00">Updated: 1 Jan 2027</time><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">4 mins</span>
+      <time datetime="2023-07-26T11:31:38-03:00">26 Jul 2023</time><span class="px-2 text-primary-500">&middot;</span><time datetime="2027-01-01T16:49:02-03:00">Updated: 1 Jan 2027</time><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">4 mins</span>
     
 
     
@@ -2818,7 +2835,7 @@
   <div class="flex flex-row flex-wrap items-center">
     
     
-      <time datetime="2023-07-03T14:18:30-03:00">3 Jul 2023</time><span class="px-2 text-primary-500">&middot;</span><time datetime="2027-01-01T01:09:36-03:00">Updated: 1 Jan 2027</time><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">3 mins</span>
+      <time datetime="2023-07-03T14:18:30-03:00">3 Jul 2023</time><span class="px-2 text-primary-500">&middot;</span><time datetime="2027-01-01T16:49:02-03:00">Updated: 1 Jan 2027</time><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">3 mins</span>
     
 
     

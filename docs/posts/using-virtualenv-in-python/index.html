@@ -115,7 +115,7 @@
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="posts">
 		<meta property="article:published_time" content="2023-07-03T14:18:30-03:00">
-		<meta property="article:modified_time" content="2027-01-01T01:09:36-03:00">
+		<meta property="article:modified_time" content="2027-01-01T16:49:02-03:00">
 		<meta property="article:tag" content="Python">
 		<meta property="article:tag" content="Pip">
 		<meta property="article:tag" content="Virtualenv">
@@ -247,6 +247,16 @@
 
 
 
+  
+  
+  
+  
+  <script
+    defer
+    type="text/javascript"
+    src="/js/mermaid.bundle.cf4295efdf563755f2db655b68a7bce66c479acf66ad5cb89bb219b165b1f7f5da3a280b8a4193db4e759826907e56495328b394805e830c42550ee96993fa34.js"
+    integrity="sha512-z0KV799WN1Xy22VbaKe85mxHms9mrVy4m7IZsWWx9/XaOigLikGT2051mCaQflZJUyizlIBegwxCVQ7paZP6NA=="></script>
+
 
 
 
@@ -326,12 +336,12 @@
     "dateCreated": "2023-07-03T14:18:30-03:00",
     "datePublished": "2023-07-03T14:18:30-03:00",
     
-    "dateModified": "2027-01-01T01:09:36-03:00",
+    "dateModified": "2027-01-01T16:49:02-03:00",
     
     "keywords": ["Python","Pip","Virtualenv","Shell"],
     
     "mainEntityOfPage": "https://jessicaccp.github.io/posts/using-virtualenv-in-python/",
-    "wordCount":  478 
+    "wordCount":  508 
   },
   {
     "@context": "https://schema.org",
@@ -1277,7 +1287,7 @@
   <div class="flex flex-row flex-wrap items-center">
     
     
-      <time datetime="2023-07-03T14:18:30-03:00">3 Jul 2023</time><span class="px-2 text-primary-500">&middot;</span><time datetime="2027-01-01T01:09:36-03:00">Updated: 1 Jan 2027</time><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">3 mins</span><span class="px-2 text-primary-500">&middot;</span><span class="mb-[2px]">
+      <time datetime="2023-07-03T14:18:30-03:00">3 Jul 2023</time><span class="px-2 text-primary-500">&middot;</span><time datetime="2027-01-01T16:49:02-03:00">Updated: 1 Jan 2027</time><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">3 mins</span><span class="px-2 text-primary-500">&middot;</span><span class="mb-[2px]">
   <span
     id="zen-mode-button"
     class="text-lg hover:text-primary-500"
@@ -1860,6 +1870,13 @@
 <p>Installing Python packages globally can cause compatibility problems between projects. A virtual environment isolates a project&rsquo;s dependencies, so they don&rsquo;t interfere with each other.</p>
 <p>Virtualenv is a tool for creating these environments. It has its own installation directories and doesn&rsquo;t share libraries with other virtual environments.</p>
 <p>Python 3.3+ also includes <a href="https://docs.python.org/3/library/venv.html"  target="_blank" rel="noreferrer" data-new-tab-note="opens in a new tab">venv</a>, which covers the basic use case. On Debian or Ubuntu, you may need <code>sudo apt install python3-venv</code> to use it. If you only need a simple environment, <code>python3 -m venv venv</code> is enough. This post uses <code>virtualenv</code>, a third-party alternative.</p>
+<p>The workflow in this post is:</p>
+<pre class="not-prose mermaid">flowchart LR
+  A[&#34;Install virtualenv&#34;] --&gt; B[&#34;Create venv&#34;]
+  B --&gt; C[&#34;Activate venv&#34;]
+  C --&gt; D[&#34;Install packages&#34;]
+  D --&gt; E[&#34;Freeze requirements&#34;]
+  C --&gt; F[&#34;Deactivate&#34;]</pre>
 
 <h2 class="relative group">Installation
     <div id="installation" class="anchor"></div>
@@ -1876,8 +1893,8 @@
 </span></span><span class="line"><span class="cl">$ python3 -m pip install virtualenv</span></span></code></pre></div></div>
 <p>Prefer to use <code>python3 -m pip</code> instead of just <code>pip</code>, as the Python documentation suggests.</p>
 <p>You may see a warning like this (the path and versions depend on your system):</p>
-<blockquote><p>WARNING: The scripts pip, pip3 and pip3.10 are installed in &lsquo;/home/your-user/.local/bin&rsquo; which is not on PATH. Consider adding this directory to PATH or, if you prefer to suppress this warning, use &ndash;no-warn-script-location.</p>
-</blockquote><p>If you&rsquo;re using Bash on Linux, add that directory to your PATH in <code>~/.bashrc</code> and reload the file:</p>
+<div class="highlight-wrapper"><div class="codeblock-title">pip warning</div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">WARNING: The scripts pip, pip3 and pip3.10 are installed in &#39;/home/your-user/.local/bin&#39; which is not on PATH. Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.</span></span></code></pre></div></div>
+<p>If you&rsquo;re using Bash on Linux, add that directory to your PATH in <code>~/.bashrc</code> and reload the file:</p>
 <div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ <span class="nb">echo</span> <span class="s1">&#39;export PATH=&#34;$HOME/.local/bin:$PATH&#34;&#39;</span> &gt;&gt; ~/.bashrc
 </span></span><span class="line"><span class="cl">$ <span class="nb">source</span> ~/.bashrc</span></span></code></pre></div></div>
 <p>After reloading the shell, the warning should be gone.</p>
@@ -1896,8 +1913,14 @@
 <p>Your venv is set and there should be a folder inside your project named <code>venv</code>. Whenever you want to activate the environment, use the activate script:</p>
 <div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ <span class="nb">source</span> venv/bin/activate</span></span></code></pre></div></div>
 <p>It&rsquo;ll show something like <code>(venv)</code> next to your user on the shell prompt. On Windows, the activation script is <code>venv\Scripts\activate</code>.</p>
-<p>If you&rsquo;re using Git, don&rsquo;t forget to add the folder to <code>.gitignore</code>:</p>
-<div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ <span class="nb">echo</span> <span class="s1">&#39;venv&#39;</span> &gt;&gt; .gitignore</span></span></code></pre></div></div>
+<div class="admonition relative overflow-hidden rounded-lg border-l-4 my-3 px-4 py-3 shadow-sm" data-type="tip">
+      <div class="flex items-center gap-2 font-semibold text-inherit">
+        <div class="flex shrink-0 h-5 w-5 items-center justify-center text-lg"><span class="relative block icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path fill="currentColor" d="M112.1 454.3c0 6.297 1.816 12.44 5.284 17.69l17.14 25.69c5.25 7.875 17.17 14.28 26.64 14.28h61.67c9.438 0 21.36-6.401 26.61-14.28l17.08-25.68c2.938-4.438 5.348-12.37 5.348-17.7L272 415.1h-160L112.1 454.3zM191.4 .0132C89.44 .3257 16 82.97 16 175.1c0 44.38 16.44 84.84 43.56 115.8c16.53 18.84 42.34 58.23 52.22 91.45c.0313 .25 .0938 .5166 .125 .7823h160.2c.0313-.2656 .0938-.5166 .125-.7823c9.875-33.22 35.69-72.61 52.22-91.45C351.6 260.8 368 220.4 368 175.1C368 78.61 288.9-.2837 191.4 .0132zM192 96.01c-44.13 0-80 35.89-80 79.1C112 184.8 104.8 192 96 192S80 184.8 80 176c0-61.76 50.25-111.1 112-111.1c8.844 0 16 7.159 16 16S200.8 96.01 192 96.01z"/></svg>
+</span></div>
+        <div class="grow">
+          Tip
+        </div>
+      </div><div class="admonition-content mt-3 text-base leading-relaxed text-inherit"><p>If you&rsquo;re using Git, add the environment folder to <code>.gitignore</code>:</p></div></div><div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ <span class="nb">echo</span> <span class="s1">&#39;venv&#39;</span> &gt;&gt; .gitignore</span></span></code></pre></div></div>
 <p>As you install packages, you can record their exact versions in a requirements file:</p>
 <div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ python3 -m pip freeze &gt; requirements.txt</span></span></code></pre></div></div>
 <p>On another machine, create and activate a virtual environment and install the requirements with:</p>
@@ -1918,8 +1941,14 @@
 <p>With the environment activated, install a package with the command below. You can also install a specific version:</p>
 <div class="highlight-wrapper"><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">$ python3 -m pip install package_name
 </span></span><span class="line"><span class="cl">$ python3 -m pip install <span class="nv">package_name</span><span class="o">==</span>0.3</span></span></code></pre></div></div>
-<p>Do not use <code>--user</code> inside a virtual environment. The active environment already isolates the packages; <code>--user</code> would install outside it.</p>
-<p>After installing a package, update the requirements file again.</p>
+<div class="admonition relative overflow-hidden rounded-lg border-l-4 my-3 px-4 py-3 shadow-sm" data-type="warning">
+      <div class="flex items-center gap-2 font-semibold text-inherit">
+        <div class="flex shrink-0 h-5 w-5 items-center justify-center text-lg"><span class="relative block icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M506.3 417l-213.3-364c-16.33-28-57.54-28-73.98 0l-213.2 364C-10.59 444.9 9.849 480 42.74 480h426.6C502.1 480 522.6 445 506.3 417zM232 168c0-13.25 10.75-24 24-24S280 154.8 280 168v128c0 13.25-10.75 24-23.1 24S232 309.3 232 296V168zM256 416c-17.36 0-31.44-14.08-31.44-31.44c0-17.36 14.07-31.44 31.44-31.44s31.44 14.08 31.44 31.44C287.4 401.9 273.4 416 256 416z"/></svg>
+</span></div>
+        <div class="grow">
+          Warning
+        </div>
+      </div><div class="admonition-content mt-3 text-base leading-relaxed text-inherit"><p>Do not use <code>--user</code> inside a virtual environment. The active environment already isolates the packages; <code>--user</code> would install outside it.</p></div></div><p>After installing a package, update the requirements file again.</p>
 <p>That&rsquo;s it. Activate the environment before installing dependencies, and keep <code>requirements.txt</code> updated so the project can be recreated elsewhere.</p>
 <p>Happy coding!</p>
 
@@ -2197,7 +2226,7 @@
   <div class="flex flex-row flex-wrap items-center">
     
     
-      <time datetime="2023-06-28T14:34:30-03:00">28 Jun 2023</time><span class="px-2 text-primary-500">&middot;</span><time datetime="2027-01-01T01:46:27-03:00">Updated: 1 Jan 2027</time><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">4 mins</span>
+      <time datetime="2023-06-28T14:34:30-03:00">28 Jun 2023</time><span class="px-2 text-primary-500">&middot;</span><time datetime="2027-01-01T16:49:02-03:00">Updated: 1 Jan 2027</time><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">4 mins</span>
     
 
     
@@ -2705,7 +2734,7 @@
   <div class="flex flex-row flex-wrap items-center">
     
     
-      <time datetime="2023-07-26T11:31:38-03:00">26 Jul 2023</time><span class="px-2 text-primary-500">&middot;</span><time datetime="2027-01-01T01:02:14-03:00">Updated: 1 Jan 2027</time><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">4 mins</span>
+      <time datetime="2023-07-26T11:31:38-03:00">26 Jul 2023</time><span class="px-2 text-primary-500">&middot;</span><time datetime="2027-01-01T16:49:02-03:00">Updated: 1 Jan 2027</time><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">4 mins</span>
     
 
     
